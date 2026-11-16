@@ -3775,6 +3775,28 @@ redsalud,2026Q2,current_debt_share,0.239482,provider,core
 redsalud,2026Q2,dso,87.8347,provider,core
 redsalud,2026Q2,dpo,78.986,provider,core
 redsalud,2026Q2,capex_ratio,0.045064,provider,core
+redsalud,2026Q3,revenue_ltm,979.692,provider,core
+redsalud,2026Q3,revenue_growth,0.209461,provider,core
+redsalud,2026Q3,gross_margin,0.251415,provider,core
+redsalud,2026Q3,ebit_margin,0.0797601,provider,core
+redsalud,2026Q3,ebitda_margin,0.123807,provider,core
+redsalud,2026Q3,net_margin,0.0350908,provider,core
+redsalud,2026Q3,roe,0.110605,provider,core
+redsalud,2026Q3,roa,0.0368397,provider,core
+redsalud,2026Q3,cost_of_sales_ratio,0.748585,provider,core
+redsalud,2026Q3,admin_ratio,0.171655,provider,core
+redsalud,2026Q3,da_ratio,0.044047,provider,core
+redsalud,2026Q3,current_ratio,0.964812,provider,core
+redsalud,2026Q3,quick_ratio,0.908365,provider,core
+redsalud,2026Q3,cash_to_current_debt,0.16384,provider,core
+redsalud,2026Q3,cfo_margin,0.0786722,provider,core
+redsalud,2026Q3,liabilities_to_equity,2.16338,provider,core
+redsalud,2026Q3,net_debt_to_ebitda,3.67163,provider,core
+redsalud,2026Q3,interest_coverage,4.69887,provider,core
+redsalud,2026Q3,current_debt_share,0.251891,provider,core
+redsalud,2026Q3,dso,92.0029,provider,core
+redsalud,2026Q3,dpo,77.6531,provider,core
+redsalud,2026Q3,capex_ratio,0.0445337,provider,core
 banmedica,2016Q1,receivables_overdue_share,0.630687,integrated,historical
 banmedica,2016Q2,receivables_overdue_share,0.619348,integrated,historical
 banmedica,2016Q3,receivables_overdue_share,0.615728,integrated,historical
@@ -3941,6 +3963,7 @@ redsalud,2025Q3,receivables_overdue_share,0.889514,provider,core
 redsalud,2025Q4,receivables_overdue_share,0.914641,provider,core
 redsalud,2026Q1,receivables_overdue_share,0.927252,provider,core
 redsalud,2026Q2,receivables_overdue_share,0.937834,provider,core
+redsalud,2026Q3,receivables_overdue_share,0.923985,provider,core
 banmedica,2016Q1,receivables_over_180_share,0.340331,integrated,historical
 banmedica,2016Q2,receivables_over_180_share,0.370171,integrated,historical
 banmedica,2016Q3,receivables_over_180_share,0.383267,integrated,historical
@@ -4107,6 +4130,7 @@ redsalud,2025Q3,receivables_over_180_share,0.296502,provider,core
 redsalud,2025Q4,receivables_over_180_share,0.337545,provider,core
 redsalud,2026Q1,receivables_over_180_share,0.340561,provider,core
 redsalud,2026Q2,receivables_over_180_share,0.375492,provider,core
+redsalud,2026Q3,receivables_over_180_share,0.377363,provider,core
 banmedica,2016Q1,allowance_coverage,0.221029,integrated,historical
 banmedica,2016Q2,allowance_coverage,0.221348,integrated,historical
 banmedica,2016Q3,allowance_coverage,0.269322,integrated,historical
@@ -4291,6 +4315,7 @@ redsalud,2025Q3,allowance_coverage,0.163365,provider,core
 redsalud,2025Q4,allowance_coverage,0.159815,provider,core
 redsalud,2026Q1,allowance_coverage,0.185547,provider,core
 redsalud,2026Q2,allowance_coverage,0.193353,provider,core
+redsalud,2026Q3,allowance_coverage,0.183445,provider,core
 banmedica,2017Q2,payables_overdue_share,0.0196639,integrated,historical
 banmedica,2017Q3,payables_overdue_share,0.0301253,integrated,historical
 banmedica,2017Q4,payables_overdue_share,0.0109611,integrated,historical
@@ -4430,6 +4455,7 @@ redsalud,2025Q3,payables_overdue_share,0.151981,provider,core
 redsalud,2025Q4,payables_overdue_share,0.113001,provider,core
 redsalud,2026Q1,payables_overdue_share,0.182634,provider,core
 redsalud,2026Q2,payables_overdue_share,0.159959,provider,core
+redsalud,2026Q3,payables_overdue_share,0.126043,provider,core
 banmedica,2017Q2,payables_over_90_share,0.00486498,integrated,historical
 banmedica,2017Q3,payables_over_90_share,0.00785817,integrated,historical
 banmedica,2017Q4,payables_over_90_share,0.00229456,integrated,historical
@@ -4569,6 +4595,7 @@ redsalud,2025Q3,payables_over_90_share,0.0784226,provider,core
 redsalud,2025Q4,payables_over_90_share,0.0716693,provider,core
 redsalud,2026Q1,payables_over_90_share,0.112754,provider,core
 redsalud,2026Q2,payables_over_90_share,0.0902904,provider,core
+redsalud,2026Q3,payables_over_90_share,0.0981283,provider,core
 banmedica,2017Q1,cost_of_risk,0.0157154,integrated,historical
 banmedica,2017Q2,cost_of_risk,0.0167472,integrated,historical
 banmedica,2017Q3,cost_of_risk,0.00869838,integrated,historical
@@ -4733,6 +4760,7 @@ redsalud,2025Q3,cost_of_risk,0.00959274,provider,core
 redsalud,2025Q4,cost_of_risk,0.00926774,provider,core
 redsalud,2026Q1,cost_of_risk,0.0178827,provider,core
 redsalud,2026Q2,cost_of_risk,0.019994,provider,core
+redsalud,2026Q3,cost_of_risk,0.02687,provider,core
 banmedica,2017Q1,ebitda_before_credit_losses_margin,0.102794,integrated,historical
 banmedica,2017Q2,ebitda_before_credit_losses_margin,0.103926,integrated,historical
 banmedica,2017Q3,ebitda_before_credit_losses_margin,0.0901168,integrated,historical
@@ -4897,3 +4925,4 @@ redsalud,2025Q3,ebitda_before_credit_losses_margin,0.126763,provider,core
 redsalud,2025Q4,ebitda_before_credit_losses_margin,0.128697,provider,core
 redsalud,2026Q1,ebitda_before_credit_losses_margin,0.137747,provider,core
 redsalud,2026Q2,ebitda_before_credit_losses_margin,0.136681,provider,core
+redsalud,2026Q3,ebitda_before_credit_losses_margin,0.150677,provider,core

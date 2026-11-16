@@ -4,11 +4,11 @@
   "repo": "chile-clinics-benchmark",
   "title": "Chilean private clinics through the Isapre crisis",
   "question": "How hard did Chile's Isapre crisis hit the private clinic operators that report to the CMF, and did it show up first in receivables, impairments or liquidity?",
-  "as_of": "2026Q2",
+  "as_of": "2026Q3",
   "frequency": "quarterly",
-  "updated": "2026-10-21",
+  "updated": "2026-11-16",
   "source": "CMF XBRL filings: financial statements and notes (as reported)",
-  "headline": "In 2026Q2, CLC's allowance covered 48% of its gross trade receivables (at most 18% in 2017–2021); LTM cost of risk was 8.7% at CLC, 1.7% at Indisa and 2.0% at RedSalud.",
+  "headline": "In 2026Q2, CLC's allowance covered 48% of its gross trade receivables (at most 18% in 2017–2021); LTM cost of risk was 8.7% at CLC, 1.7% at Indisa and 2.7% at RedSalud.",
   "figure": "docs/figures/allowance_coverage-light.png",
   "metrics": [
     {
@@ -94,41 +94,41 @@
     {
       "id": "redsalud_allowance_coverage",
       "label": "RedSalud: Allowance for credit losses / gross trade receivables",
-      "value": 0.1934,
+      "value": 0.1834,
       "unit": "share",
-      "period": "2026Q2",
-      "previous": 0.1855,
-      "change": 0.0078,
+      "period": "2026Q3",
+      "previous": 0.1934,
+      "change": -0.0099,
       "change_type": "points"
     },
     {
       "id": "redsalud_receivables_over_180_share",
       "label": "RedSalud: Gross trade receivables more than 180 days past due",
-      "value": 0.3755,
+      "value": 0.3774,
       "unit": "share",
-      "period": "2026Q2",
-      "previous": 0.3406,
-      "change": 0.0349,
+      "period": "2026Q3",
+      "previous": 0.3755,
+      "change": 0.0019,
       "change_type": "points"
     },
     {
       "id": "redsalud_cost_of_risk",
       "label": "RedSalud: Cost of risk (credit losses / revenue, LTM)",
-      "value": 0.02,
+      "value": 0.0269,
       "unit": "share",
-      "period": "2026Q2",
-      "previous": 0.0179,
-      "change": 0.0021,
+      "period": "2026Q3",
+      "previous": 0.02,
+      "change": 0.0069,
       "change_type": "points"
     },
     {
       "id": "redsalud_ebitda_before_credit_losses_margin",
       "label": "RedSalud: EBITDA margin before credit losses, LTM",
-      "value": 0.1367,
+      "value": 0.1507,
       "unit": "share",
-      "period": "2026Q2",
-      "previous": 0.1377,
-      "change": -0.0011,
+      "period": "2026Q3",
+      "previous": 0.1367,
+      "change": 0.014,
       "change_type": "points"
     }
   ]

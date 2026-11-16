@@ -1,6 +1,6 @@
 # Validation report
 
-**0 errors, 0 warnings, 5 explained, 101 info.**
+**0 errors, 0 warnings, 5 explained, 102 info.**
 
 ## Coverage
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | clc | 42 | 2016Q1 | 2026Q2 |
 | indisa | 42 | 2016Q1 | 2026Q2 |
-| redsalud | 42 | 2016Q1 | 2026Q2 |
+| redsalud | 43 | 2016Q1 | 2026Q3 |
 | banmedica | 34 | 2016Q1 | 2024Q2 |
 | bupa | 25 | 2016Q1 | 2022Q1 |
 
@@ -127,3 +127,4 @@
 | restated | redsalud | 2024Q2 | 1 | 1 figures restated: CastigosDelPeriodo |
 | restated | redsalud | 2024Q3 | 2 | 2 figures restated: CashFlowsFromUsedInOperatingActivities, CastigosDelPeriodo |
 | restated | redsalud | 2024Q4 | 7 | 7 figures restated: CashAndCashEquivalents, CashFlowsFromUsedInOperatingActivities, CastigosDelPeriodo, CurrentAssets, CurrentLiabilities, TradeAndOtherCurrentPayables, TradeAndOtherCurrentReceivables |
+| restated | redsalud | 2025Q3 | 1 | 1 figures restated: CastigosDelPeriodo |
