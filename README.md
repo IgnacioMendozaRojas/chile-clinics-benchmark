@@ -26,6 +26,7 @@
 | Catch restatements instead of silently mixing bases | Every figure as reported; later comparatives logged in [`restatements.csv`](data/processed/restatements.csv) and drawn next to the original |
 | Compare peers on the same definitions | One concept map for five issuers ([`config/concepts.yaml`](config/concepts.yaml)), providers and integrated groups flagged |
 | Early warning: which indicator breaks first | First quarter outside the 2017–2021 range, per issuer and indicator ([`sequence.py`](src/clinics/sequence.py)) |
+| Understand what a provider's revenue pays for | Every CLP 1,000 billed split into staff, suppliers, credit losses, depreciation, debt, tax and profit ([`costs.py`](src/clinics/costs.py)) |
 | Separate credit losses from operating performance | EBITDA margin before and after credit losses, in one chart |
 | Explain jumps rather than ignore them | Revaluations and base effects documented with their filing in [`config/known_events.yaml`](config/known_events.yaml) |
 | Keep the analysis current without manual work | [`update.yml`](.github/workflows/update.yml) downloads new filings twice a month, validates them, redraws the figures and the reading below |
@@ -93,6 +94,30 @@ All figures as reported to the CMF.
   of none of its 2017–2021 ranges; Indisa's margin and receivables did in 2023 and have recovered since.
 - **Banmédica, which owns an Isapre, moved fastest**: its DSO, margins and liquidity broke out in 2022, and its
   allowance coverage rose from 22.5% at the end of 2022 to 35.4% at the end of 2023, before it stopped filing in 2024.
+
+## What a clinic bill pays for
+
+Every CLP 1,000 a clinic bills, split into who receives it (last twelve months, from
+[`cost_structure.csv`](data/processed/cost_structure.csv)):
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/cost_structure-dark.png">
+  <img alt="What every CLP 1,000 of clinic revenue pays for, 2019Q4 and 2026Q3: staff and suppliers cost CLC 1,023, Indisa 868 and RedSalud 849" src="docs/figures/cost_structure-light.png">
+</picture>
+
+- **At Indisa and RedSalud, about 850–870 of every 1,000 go to staff and suppliers**, much as before the crisis;
+  what is left pays for buildings and equipment (depreciation, about 45–60), debt (about 25) and profit (65 at
+  Indisa and 35 at RedSalud in the year to 2026Q3, against 77 and 19 in 2019).
+- **The split between staff and suppliers says more about how a clinic hires than about what it costs.** Staff take
+  555 at Indisa and 326 at RedSalud; doctors who bill fees instead of drawing a salary are paid as suppliers. Staff
+  and suppliers together are the comparable figure.
+- **CLC spends more than it bills.** Staff and suppliers cost 1,023 per 1,000 billed, interest another 74, and the
+  year closed with a loss of 166. Its cash payments to suppliers fell from CLP 275 bn in 2022 to 126 bn in 2024 and
+  rose back to 238 bn in 2025, when its long-term debt grew from 152 bn to 240 bn: it held back payments and caught
+  up with borrowed money.
+- **Patients pay more than clinic revenue shows.** Clinics collect more cash than they bill: 1,024 per 1,000 at
+  Indisa, 1,145 at RedSalud and 1,401 at CLC. The excess appears to be fees collected on behalf of doctors and passed
+  on, which are not clinic revenue.
 
 ## Before vs after
 
@@ -163,6 +188,7 @@ is not an improvement. Coverage was checked quarter by quarter with `clinics.pro
 | [`notes.csv`](data/processed/notes.csv) | Issuer × quarter × note item: receivables by days past due, allowance, payables not yet due and overdue |
 | [`indicators.csv`](data/processed/indicators.csv) | Issuer × quarter × indicator, with issuer type and panel |
 | [`credit_losses.csv`](data/processed/credit_losses.csv) | LTM credit-loss charge per issuer and quarter, with the method used |
+| [`cost_structure.csv`](data/processed/cost_structure.csv) | Per CLP 1,000 of LTM revenue: staff, suppliers and medical fees, credit losses, depreciation, net finance costs, tax, other and profit; cash collected per 1,000 billed |
 | [`sequence.csv`](data/processed/sequence.csv) | Pre-crisis range and first break of each indicator, per issuer |
 | [`latest.json`](data/processed/latest.json) | The latest reading, in the same schema as my other self-updating repos |
 | [`restatements.csv`](data/processed/restatements.csv) | Figures a later filing presents differently: as reported vs revised |
@@ -189,6 +215,11 @@ is not an improvement. Coverage was checked quarter by quarter with `clinics.pro
   expenses are measured alike). EBITDA adds depreciation and amortisation, including right-of-use assets from 2019
   (IFRS 16 is a level break). Gross financial debt = other financial liabilities + lease liabilities; net debt
   subtracts cash. Ratios are nominal: both sides come from the same period, so inflation cancels.
+- **What revenue pays for.** Staff = employee benefits expense (CLC stopped tagging it in 2024: cash paid to
+  employees instead, which equals the expense at Indisa and runs about 10% below it at RedSalud). Suppliers and
+  medical fees = cost of sales + administrative expenses − staff − depreciation − credit losses inside those lines.
+  Other = revenue minus every other item, so the items add up to 1,000. Cash collected comes from the direct-method
+  cash flow statement.
 - **Credit losses.** Only Indisa files the IFRS 9 credit-loss expense consistently (a line of its income statement
   since 2019Q4), and no issuer tags it in its notes. Elsewhere the LTM charge is estimated from the allowance:
   change over four quarters plus write-offs (filed by RedSalud only). Without write-offs it is a lower bound,
@@ -221,7 +252,9 @@ Raw filings are downloaded to a temporary directory and deleted after parsing; o
 
 ## Next
 
-Not yet automated: capacity and activity (beds, occupancy, surgeries, m²), the revenue mix by payer (Isapre,
+In progress: the payer side from the Superintendencia de Salud (prices billed to Isapres, coverage and copayments,
+members joining and leaving, Isapre solvency); a probe ([`probe-sis.yml`](.github/workflows/probe-sis.yml)) checks
+the runner can download it. Not yet automated: capacity and activity (beds, occupancy, surgeries, m²), the revenue mix by payer (Isapre,
 Fonasa, private) and a cross-check against the ratios published in each MD&A. These live in PDF tables
 (*Análisis Razonado*) whose layout differs by issuer and year. Revenue growth in real terms (IPC deflator) is also
 pending.

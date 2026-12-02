@@ -456,8 +456,74 @@ def fig_sequence(seq, issuers, out):
         yield c.save(out, "sequence")
 
 
+COST_ITEMS = ["staff", "suppliers_other", "credit_losses", "depreciation_amortisation", "net_finance_costs",
+              "income_tax", "other", "profit"]  # fmt: skip
+COST_BASE = "2019Q4"  # last full year before COVID and the Isapre crisis
+
+
+def fig_costs(cost, issuers, out):
+    """Per CLP 1,000 billed: a pre-crisis bar and the latest bar for each core issuer."""
+    from .costs import ITEMS
+
+    core = [k for k in ORDER if issuers[k].panel == "core" and k in set(cost["issuer"])]
+    rows = []
+    for k in core:
+        g = cost[cost["issuer"] == k].set_index("period")
+        for p in (COST_BASE, g.index.max()):
+            if p in g.index:
+                rows.append((k, p, g.loc[p]))
+    latest = {k: r for k, p, r in rows if p != COST_BASE}  # rows are in period order, so the latest wins
+    paid = ", ".join(f"{issuers[k].short} {r.staff + r.suppliers_other:,.0f}" for k, r in latest.items())
+    title = f"Per CLP 1,000 billed, staff and suppliers cost {paid}"
+    sub = f"Revenue split by what it pays for, last twelve months: {COST_BASE} (pre-crisis) and the latest quarter"
+    source = (
+        SOURCE
+        + " Method: staff = employee benefits expense (CLC from 2024: cash paid to employees); suppliers include "
+        "medical fees of doctors who are not employees, drugs and supplies; credit losses as in the cost-of-risk "
+        "chart. "
+        "Items add up to 1,000; a loss or net other income is drawn left of zero."
+    )
+    labels = [f"{issuers[k].short}  {p}" for k, p, _ in rows]
+    for c in charts(title, sub, source, size=(9, 5.4)):
+        ax = c.ax
+        ax.grid(False)
+        ax.grid(axis="x", color=c.t["grid"], linewidth=0.8)
+        y = -np.array([i + 0.45 * (i // 2) for i in range(len(rows))])
+        named = set()
+        for i, item in enumerate(COST_ITEMS):
+            color = c.color(i)
+            for yy, (_, _, r) in zip(y, rows, strict=True):
+                v = float(r[item])
+                if np.isnan(v) or v == 0:
+                    continue
+                pos = sum(max(float(r[j]), 0) for j in COST_ITEMS[:i])
+                neg = sum(min(float(r[j]), 0) for j in COST_ITEMS[:i])
+                left = pos if v > 0 else neg + v
+                ax.barh(yy, abs(v), left=left, height=0.72, color=color, edgecolor=c.t["surface"], linewidth=0.8,
+                        hatch="////" if v < 0 else None, label=None if item in named else ITEMS[item])  # fmt: skip
+                named.add(item)
+                if abs(v) >= 55:
+                    ax.text(left + abs(v) / 2, yy, f"{v:,.0f}", ha="center", va="center", fontsize=7.5,
+                            color=c.t["surface"])  # fmt: skip
+        ax.axvline(1000, color=c.t["text"], linewidth=1, linestyle=(0, (2, 2)))
+        ax.text(1000, y[-1] - 0.55, " 1,000 = revenue", color=c.t["muted"], fontsize=8, va="top")
+        ax.axvline(0, color=c.t["grid"], linewidth=1)
+        ax.set_yticks(y, labels)
+        ax.tick_params(axis="y", colors=c.t["text"])
+        ax.xaxis.set_major_formatter(lambda v, _: f"{v:,.0f}")
+        lo = min(sum(min(float(r[j]), 0) for j in COST_ITEMS) for _, _, r in rows)
+        hi = max(sum(max(float(r[j]), 0) for j in COST_ITEMS) for _, _, r in rows)
+        ax.set_xlim(min(lo * 1.05, -20), hi * 1.03)
+        c.fig.subplots_adjust(left=0.15, right=0.97, top=0.74, bottom=0.19)
+        handles, names = ax.get_legend_handles_labels()
+        ax.legend(handles, names, ncol=4, frameon=False, fontsize=7.5, columnspacing=1.0, labelcolor=c.t["text"],
+                  loc="lower left", bbox_to_anchor=(0, 1.0), handlelength=1.2)  # fmt: skip
+        yield c.save(out, "cost_structure")
+
+
 FIGURES = [
     "allowance_coverage",
+    "cost_structure",
     "receivables_over_180",
     "dso",
     "payables_overdue",
@@ -472,6 +538,7 @@ def render(data: Path, out: Path) -> list[Path]:
     ind = pd.read_csv(data / "indicators.csv")
     statements = pd.read_csv(data / "statements.csv")
     seq = pd.read_csv(data / "sequence.csv")
+    cost = pd.read_csv(data / "cost_structure.csv")
     revised = revised_indicators(statements) if "revised" in statements else pd.DataFrame()
     issuers = load_issuers()
     out.mkdir(parents=True, exist_ok=True)
@@ -485,6 +552,7 @@ def render(data: Path, out: Path) -> list[Path]:
         fig_cost_of_risk(ind, revised, issuers, out),
         fig_ebitda(ind, revised, issuers, out),
         fig_sequence(seq, issuers, out),
+        fig_costs(cost, issuers, out),
     ):
         paths.extend(gen)
     return paths

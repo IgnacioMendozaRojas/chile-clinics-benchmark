@@ -8,6 +8,7 @@ builds the canonical statements and indicators, runs the validations and writes:
     statements.csv        issuer x quarter x variable (CLP; balances, YTD, quarter, LTM)
     notes.csv             issuer x quarter x note item (receivables ageing, allowance, payables)
     credit_losses.csv     credit-loss charge per issuer and quarter, with the method used
+    cost_structure.csv    what every CLP 1,000 of revenue pays for (staff, suppliers, ..., profit), LTM
     sequence.csv          first quarter each indicator left its 2017-2021 range
     indicators.csv        issuer x quarter x indicator
     coverage.csv          which quarters each issuer filed
@@ -28,7 +29,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import credit, indicators, notes, sequence, statements, validate
+from . import costs, credit, indicators, notes, sequence, statements, validate
 from .facts import as_reported, consolidated_facts, parse
 from .fetch import Quarter, iter_instances, last_closed_quarter, quarter_range
 from .issuers import load_issuers
@@ -75,6 +76,7 @@ def build_all(
         "statements": st,
         "notes": note_table,
         "credit_losses": credit_detail,
+        "cost_structure": costs.compute(st, credit_detail),
         "sequence": seq,
         "indicators": ind,
         "coverage": coverage,
@@ -89,6 +91,7 @@ def write(tables: dict[str, pd.DataFrame], out: Path) -> None:
     tables["statements"].to_csv(out / "statements.csv", index=False, float_format="%.0f")
     tables["notes"].to_csv(out / "notes.csv", index=False, float_format="%.0f")
     tables["credit_losses"].to_csv(out / "credit_losses.csv", index=False, float_format="%.6g")
+    tables["cost_structure"].to_csv(out / "cost_structure.csv", index=False, float_format="%.6g")
     tables["sequence"].to_csv(out / "sequence.csv", index=False, float_format="%.6g")
     tables["indicators"].to_csv(out / "indicators.csv", index=False, float_format="%.6g")
     tables["coverage"].to_csv(out / "coverage.csv", index=False)

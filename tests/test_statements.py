@@ -165,3 +165,32 @@ def test_gaps_inside_coverage_are_errors():
     )
     g = validate.gaps(cov)
     assert g[["issuer", "period", "severity"]].values.tolist() == [["bupa", "2016Q2", "error"]]
+
+
+def test_cost_structure_adds_up_to_1000():
+    from clinics import costs
+
+    def row(var, ltm):
+        return {"issuer": "x", "period": "2025Q4", "variable": var, "kind": "flow", "value": ltm, "ltm": ltm}
+
+    st = pd.DataFrame(
+        [
+            row("revenue", 200),
+            row("cost_of_sales", 150),
+            row("administrative_expense", 30),
+            row("depreciation_amortisation", 10),
+            row("payments_to_employees", 80),
+            row("finance_costs", 6),
+            row("finance_income", 1),
+            row("income_tax", 3),
+            row("profit_loss", 9),
+            row("receipts_from_customers", 230),
+        ]
+    )
+    cl = pd.DataFrame([{"issuer": "x", "period": "2025Q4", "charge_ltm": 4.0, "face_ltm": float("nan")}])
+    r = costs.compute(st, cl).iloc[0]
+    items = ["staff", "suppliers_other", "credit_losses", "depreciation_amortisation", "net_finance_costs"]
+    assert r[[*items, "income_tax", "other", "profit"]].sum() == pytest.approx(1000)
+    assert r["staff"] == pytest.approx(400) and r["staff_source"] == "cash paid"
+    assert r["suppliers_other"] == pytest.approx((180 - 10 - 4 - 80) / 200 * 1000)
+    assert r["collected"] == pytest.approx(1150)
