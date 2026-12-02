@@ -172,6 +172,12 @@ variables:
     # filed by Indisa and RedSalud; CLC does not tag it (2024Q4-2026Q3 checked)
     sign: expense
     tags: [ifrs-full:EmployeeBenefitsExpense]
+  receipts_from_customers:
+    kind: flow
+    label: Cash received from sales and services (direct-method cash flow)
+    # CLC collects more than its revenue (about CLP 235 bn against 165 bn in 2025): it appears to collect
+    # fees on behalf of doctors and pass them on, so cash shares are taken over receipts, not revenue
+    tags: [ifrs-full:ReceiptsFromSalesOfGoodsAndRenderingOfServices]
   payments_to_employees:
     kind: flow
     label: Cash paid to and on behalf of employees (direct-method cash flow)
