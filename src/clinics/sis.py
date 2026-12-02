@@ -359,7 +359,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     args.out.mkdir(parents=True, exist_ok=True)
     for name, df in tables.items():
-        df.to_csv(args.out / f"{name}.csv", index=False, float_format="%.6g")
+        df.to_csv(args.out / f"{name}.csv", index=False, float_format="%.10g")
     m = tables["isapre_members"].iloc[-1]
     summary = f"members to {m['period']}, financials {tables['isapre_financials']['as_of'].iloc[0]}"
     print(summary)
