@@ -43,7 +43,8 @@ DATA = Path(__file__).resolve().parents[1] / "data" / "processed"
 def test_render_writes_light_and_dark_png(tmp_path):
     paths = figures.render(DATA, tmp_path)
     names = {p.name for p in paths}
-    assert len(paths) == 2 * len(figures.FIGURES)
-    for name in figures.FIGURES:
+    expected = figures.FIGURES + (figures.PAYER_FIGURES if (DATA / "isapre_members.csv").exists() else [])
+    assert len(paths) == 2 * len(expected)
+    for name in expected:
         assert {f"{name}-light.png", f"{name}-dark.png"} <= names
     assert all(p.read_bytes()[:4] == b"\x89PNG" for p in paths)
