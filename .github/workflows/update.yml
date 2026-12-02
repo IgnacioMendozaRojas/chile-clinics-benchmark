@@ -30,6 +30,10 @@ jobs:
         id: build
         run: python -m clinics.update --out data/processed --annotate
 
+      - name: Payer side (Superintendencia de Salud; keeps the previous tables if it cannot update)
+        if: steps.build.outcome == 'success'
+        run: python -m clinics.sis --out data/processed --annotate
+
       - name: Regenerate figures
         if: steps.build.outcome == 'success'
         run: python -m clinics.figures --data data/processed --out docs/figures

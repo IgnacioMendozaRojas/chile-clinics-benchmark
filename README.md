@@ -27,6 +27,7 @@
 | Compare peers on the same definitions | One concept map for five issuers ([`config/concepts.yaml`](config/concepts.yaml)), providers and integrated groups flagged |
 | Early warning: which indicator breaks first | First quarter outside the 2017–2021 range, per issuer and indicator ([`sequence.py`](src/clinics/sequence.py)) |
 | Understand what a provider's revenue pays for | Every CLP 1,000 billed split into staff, suppliers, credit losses, depreciation, debt, tax and profit ([`costs.py`](src/clinics/costs.py)) |
+| Follow the counterparty's own customers | Isapre members, copayments, premiums and Isapre solvency from the Superintendencia de Salud ([`sis.py`](src/clinics/sis.py)) |
 | Separate credit losses from operating performance | EBITDA margin before and after credit losses, in one chart |
 | Explain jumps rather than ignore them | Revaluations and base effects documented with their filing in [`config/known_events.yaml`](config/known_events.yaml) |
 | Keep the analysis current without manual work | [`update.yml`](.github/workflows/update.yml) downloads new filings twice a month, validates them, redraws the figures and the reading below |
@@ -119,6 +120,45 @@ Every CLP 1,000 a clinic bills, split into who receives it (last twelve months, 
   Indisa, 1,145 at RedSalud and 1,401 at CLC. The excess appears to be fees collected on behalf of doctors and passed
   on, which are not clinic revenue.
 
+## Who pays: Isapre members
+
+The other side of the clinics' receivables: the people insured by Isapres, from the Superintendencia de Salud's
+statistics ([`sis.py`](src/clinics/sis.py)).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/isapre_contracts-dark.png">
+  <img alt="Contracts signed minus terminated per year, 2000–2026: net losses of 140 thousand in 2022 and 177 thousand in 2023, close to zero in 2026 to September" src="docs/figures/isapre_contracts-light.png">
+</picture>
+
+- **Isapres lost almost a quarter of their members.** Contributors fell from 2.02 million in December 2019 to
+  1.56 million in December 2025 (−463 thousand, −23%); with their dependants, from 3.43 to 2.52 million people.
+  Net contract losses peaked in 2023 (−177 thousand) and shrank to −40 thousand in 2025. From January to September
+  2026 contracts signed (172,028) matched those terminated (172,164): the outflow has stopped, for now.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/member_costs-dark.png">
+  <img alt="Share of the medical bill paid out of pocket by Isapre members, 2001–2025, around one third every year, and the agreed premium as a share of the taxable wage, rising from 8.2% in 2019 to 9.4% in 2025" src="docs/figures/member_costs-light.png">
+</picture>
+
+- **Members pay a third of every bill out of pocket, and have for 25 years.** In 2025 Isapres paid 66.8% of what
+  providers billed their members; the rest, 33.2%, was the members' copayment. The share has stayed between 31.1%
+  and 35.8% every year since 2001, through the crisis included. It is highest for clinical and therapeutic
+  procedures (50.7% in 2025) and lowest for services outside the Fonasa schedule (22.0%).
+- **Premiums take a larger share of wages.** The average agreed premium rose from 8.2% of the average taxable wage
+  in 2019 to 9.4% in 2025 (the legal minimum is 7%), in pesos of December 2025.
+- **Costs grew through use, not prices.** In the Superintendencia's cost indices for 2025, the real price billed to
+  Isapres rose 0.5% and the number of services per member 8.9%; the share of the bill paid by the Isapre fell
+  0.2%. In 2024: +2.5% price, +2.5% quantity, −0.2% coverage.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/isapre_standards-dark.png">
+  <img alt="Legal equity standard of each Isapre, June 2026: all above the 0.3 minimum, the thinnest Cruz Blanca and Vida Tres at 0.39" src="docs/figures/isapre_standards-light.png">
+</picture>
+
+- **Every Isapre met the legal minimums in June 2026, some with little room.** The system's equity standard rose
+  from 0.68 to 0.81 times in a year and its loss ratio fell from 92.4% to 90.6% of revenue. Cruz Blanca and Vida
+  Tres stood at 0.39 times against a minimum of 0.3; Banmédica's liquidity at 0.89 against 0.8.
+
 ## Before vs after
 
 | | 2023, by hand | Now |
@@ -189,6 +229,10 @@ is not an improvement. Coverage was checked quarter by quarter with `clinics.pro
 | [`indicators.csv`](data/processed/indicators.csv) | Issuer × quarter × indicator, with issuer type and panel |
 | [`credit_losses.csv`](data/processed/credit_losses.csv) | LTM credit-loss charge per issuer and quarter, with the method used |
 | [`cost_structure.csv`](data/processed/cost_structure.csv) | Per CLP 1,000 of LTM revenue: staff, suppliers and medical fees, credit losses, depreciation, net finance costs, tax, other and profit; cash collected per 1,000 billed |
+| [`isapre_members.csv`](data/processed/isapre_members.csv) | Isapre members, dependants, contracts signed and terminated (by member and by Isapre), agreed premium and taxable wage, per year since 1990, plus the current year to date |
+| [`isapre_copay.csv`](data/processed/isapre_copay.csv) | Share of the bill paid out of pocket, by type of service, per year since 2001 |
+| [`isapre_costs.csv`](data/processed/isapre_costs.csv) | Annual change in the Superintendencia's cost indices: price billed, quantity per member, coverage |
+| [`isapre_financials.csv`](data/processed/isapre_financials.csv) | Per-Isapre ratios and legal standards, latest quarter and a year earlier |
 | [`sequence.csv`](data/processed/sequence.csv) | Pre-crisis range and first break of each indicator, per issuer |
 | [`latest.json`](data/processed/latest.json) | The latest reading, in the same schema as my other self-updating repos |
 | [`restatements.csv`](data/processed/restatements.csv) | Figures a later filing presents differently: as reported vs revised |
@@ -220,6 +264,11 @@ is not an improvement. Coverage was checked quarter by quarter with `clinics.pro
   medical fees = cost of sales + administrative expenses − staff − depreciation − credit losses inside those lines.
   Other = revenue minus every other item, so the items add up to 1,000. Cash collected comes from the direct-method
   cash flow statement.
+- **Payer side.** The newest Superintendencia de Salud files are found on its publication pages and read by
+  their row labels. Out-of-pocket share = 1 − amount paid by the Isapre / amount billed, from the two amounts of the
+  same year: the peso amounts break level in 2021 and 2024, and the published percentage for 2021 disagrees with
+  them, so neither is used directly. If the Superintendencia cannot be reached or a file changes layout, the
+  update keeps the previous tables and says so in a warning.
 - **Credit losses.** Only Indisa files the IFRS 9 credit-loss expense consistently (a line of its income statement
   since 2019Q4), and no issuer tags it in its notes. Elsewhere the LTM charge is estimated from the allowance:
   change over four quarters plus write-offs (filed by RedSalud only). Without write-offs it is a lower bound,
@@ -252,9 +301,8 @@ Raw filings are downloaded to a temporary directory and deleted after parsing; o
 
 ## Next
 
-In progress: the payer side from the Superintendencia de Salud (prices billed to Isapres, coverage and copayments,
-members joining and leaving, Isapre solvency); a probe ([`probe-sis.yml`](.github/workflows/probe-sis.yml)) checks
-the runner can download it. Not yet automated: capacity and activity (beds, occupancy, surgeries, m²), the revenue mix by payer (Isapre,
+Not yet automated: a history of Isapre solvency (each quarterly file gives only the latest quarter and a year
+earlier), capacity and activity (beds, occupancy, surgeries, m²), the revenue mix by payer (Isapre,
 Fonasa, private) and a cross-check against the ratios published in each MD&A. These live in PDF tables
 (*Análisis Razonado*) whose layout differs by issuer and year. Revenue growth in real terms (IPC deflator) is also
 pending.

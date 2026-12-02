@@ -521,6 +521,94 @@ def fig_costs(cost, issuers, out):
         yield c.save(out, "cost_structure")
 
 
+# ── the payer side (Superintendencia de Salud) ─────────────────────────────────
+SIS_SOURCE = "Source: Superintendencia de Salud statistics; github.com/IgnacioMendozaRojas/chile-clinics-benchmark."
+# legal minimums for Isapres, as the Superintendencia reports them
+STANDARDS = {"standard_equity": 0.3, "standard_liquidity": 0.8, "standard_guarantee": 1.0}
+MONTHS_EN = dict(zip(["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+                      "octubre", "noviembre", "diciembre"], ["January", "February", "March", "April", "May", "June",
+                      "July", "August", "September", "October", "November", "December"], strict=True))  # fmt: skip
+PAYER_FIGURES = ["isapre_contracts", "member_costs", "isapre_standards"]
+
+
+def fig_contracts(members, out):
+    m = members.sort_values("year")
+    full = m[m["months"] == 12]
+    peak = full.loc[full["members"].idxmax()]
+    last = full.iloc[-1]
+    ytd = m.iloc[-1] if m.iloc[-1]["months"] < 12 else None
+    lost = peak["members"] - last["members"]
+    title = f"Isapres lost {lost / 1e3:,.0f} thousand members from {int(peak['year'])} to {int(last['year'])}"
+    sub = "Contracts signed minus contracts terminated, per year"
+    if ytd is not None:
+        sub += f"; {ytd['period']} (partial year): {ytd['net_contracts']:+,.0f}"
+    source = SIS_SOURCE + " Method: members = contributors (cotizantes) in December; a contract is a member's plan."
+    m = m[m["year"] >= 2000]
+    for c in charts(title, sub, source):
+        for _, r in m.iterrows():
+            v = r["net_contracts"]
+            c.ax.bar(r["year"], v / 1e3, width=0.75, color=c.color(0 if v >= 0 else 1),
+                     hatch="////" if r["months"] < 12 else None, edgecolor=c.t["surface"])  # fmt: skip
+        c.ax.axhline(0, color=c.t["muted"], linewidth=0.8)
+        worst = m.loc[m["net_contracts"].idxmin()]
+        label = f"{worst['net_contracts'] / 1e3:,.0f}k in {int(worst['year'])}"
+        c.note((worst["year"], worst["net_contracts"] / 1e3), label, xytext=(-120, 10))
+        c.event(2022.85, "Supreme Court ruling", 0.98)
+        c.ax.yaxis.set_major_formatter(lambda v, _: f"{v:+,.0f}k" if v else "0")
+        yield c.save(out, "isapre_contracts")
+
+
+def fig_member_costs(members, copay, out):
+    prem = members[members["months"] == 12].set_index("year")["premium_to_wage"].dropna()
+    cop = copay[copay["service"] == "All services"].set_index("year")["paid_by_member"].dropna()
+    last_p, last_c = int(prem.index.max()), int(cop.index.max())
+    paid, premium = _pct(cop[last_c]), _pct(prem[last_p])
+    title = f"Members paid {paid} of each medical bill in {last_c}; premiums took {premium} of wages"
+    span = f"{int(cop.index.min())}–{last_c} (range {_pct(cop.min())}–{_pct(cop.max())})"
+    sub = f"Share of the bill paid out of pocket {span}; agreed premium / taxable wage"
+    source = (
+        SIS_SOURCE + " Method: out-of-pocket = 1 − amount paid by the Isapre / amount billed, all services. Premium = "
+        "average agreed contribution; wage = average taxable wage of employed members (capped by law)."
+    )
+    for c in charts(title, sub, source):
+        c.line(cop.index, cop.values, 0, "Out of pocket")
+        c.line(prem.index, prem.values, 1, "Premium / wage")
+        c.ax.axhline(0.07, color=c.t["muted"], linewidth=0.8, linestyle=(0, (2, 2)))
+        c.ax.text(2010, 0.065, "legal minimum contribution: 7% of wage", color=c.t["muted"], fontsize=8,
+                  va="top")  # fmt: skip
+        c.ax.set_ylim(0, max(cop.max(), prem.max()) * 1.2)
+        c.event(2022.85, "Supreme Court ruling", 0.98)
+        c.yaxis(pct=True)
+        yield c.save(out, "member_costs")
+
+
+def fig_standards(fin, out):
+    as_of = fin["as_of"].iloc[0]
+    year = int(fin["year"].max())
+    f = fin[(fin["year"] == year) & ~fin["isapre"].str.startswith(("Subtotal", "Total"))]
+    w = f.pivot_table(index="isapre", columns="measure", values="value")
+    below = {k: w.index[w[k] < v].tolist() for k, v in STANDARDS.items() if k in w}
+    eq = w["standard_equity"].sort_values()
+    month = MONTHS_EN[as_of.split("-")[0]]
+    n_below = sorted({i for v in below.values() for i in v})
+    if n_below:
+        title = f"{len(n_below)} of {len(w)} Isapres below a legal minimum in {month} {year}: {', '.join(n_below)}"
+    else:
+        title = f"All {len(w)} Isapres met the three legal minimums in {month} {year}"
+    sub = f"Equity standard (times; legal minimum 0.3). Thinnest: {eq.index[0]} at {eq.iloc[0]:.2f}"
+    notes = [
+        f"liquidity below 0.8: {', '.join(below['standard_liquidity']) or 'none'}",
+        f"guarantee below 100%: {', '.join(below['standard_guarantee']) or 'none'}",
+    ]
+    source = SIS_SOURCE + " Method: legal standards as computed by the Superintendencia; " + "; ".join(notes) + "."
+    for c in charts(title, sub, source, size=(9, 5.2)):
+        c.hbars(list(eq.index), list(eq.values), fmt="{:.2f}", highlight=set(eq.index[eq < 0.5]))
+        c.ax.axvline(0.3, color=c.color(1), linewidth=1.2)
+        c.ax.text(0.3, len(eq) - 0.4, " legal minimum", color=c.color(1), fontsize=8, va="bottom")
+        c.fig.subplots_adjust(left=0.27, right=0.95)
+        yield c.save(out, "isapre_standards")
+
+
 FIGURES = [
     "allowance_coverage",
     "cost_structure",
@@ -555,6 +643,14 @@ def render(data: Path, out: Path) -> list[Path]:
         fig_costs(cost, issuers, out),
     ):
         paths.extend(gen)
+    if all((data / f"{n}.csv").exists() for n in ("isapre_members", "isapre_copay", "isapre_financials")):
+        members = pd.read_csv(data / "isapre_members.csv")
+        for gen in (
+            fig_contracts(members, out),
+            fig_member_costs(members, pd.read_csv(data / "isapre_copay.csv"), out),
+            fig_standards(pd.read_csv(data / "isapre_financials.csv"), out),
+        ):
+            paths.extend(gen)
     return paths
 
 
