@@ -59,11 +59,26 @@ def describe(content: bytes, url: str, rows: int = 6) -> list[str]:
     return out
 
 
+def dump(content: bytes, url: str, directory: str) -> None:
+    from pathlib import Path
+
+    engine = "xlrd" if url.lower().endswith(".xls") else "openpyxl"
+    stem = url.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+    out = Path(directory) / stem
+    out.mkdir(parents=True, exist_ok=True)
+    sheets = pd.read_excel(io.BytesIO(content), sheet_name=None, header=None, nrows=400, engine=engine)
+    for i, (name, df) in enumerate(sheets.items()):
+        df.dropna(how="all").dropna(axis=1, how="all").to_csv(
+            out / f"{i:02d}_{re.sub(r'[^A-Za-z0-9]+', '_', str(name))}.csv"
+        )
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--pattern", default=DEFAULT_PATTERN, help="regular expression on the file URL")
     p.add_argument("--max-files", type=int, default=8, help="newest matching files to download")
     p.add_argument("--annotate", action="store_true", help="also emit GitHub Actions notices")
+    p.add_argument("--dump", help="directory: also write every sheet (first 400 rows) as CSV, for inspection")
     args = p.parse_args(argv)
 
     pattern = re.compile(args.pattern)
@@ -87,6 +102,8 @@ def main(argv: list[str] | None = None) -> int:
             r = session.get(url, timeout=120)
             r.raise_for_status()
             report.append((name, [f"{len(r.content) / 1e3:.0f} KB {url}"] + describe(r.content, url)))
+            if args.dump:
+                dump(r.content, url, args.dump)
         except Exception as e:  # noqa: BLE001 - a probe reports every failure and goes on
             report.append((name, [f"ERROR {type(e).__name__}: {e}"]))
 

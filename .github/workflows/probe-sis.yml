@@ -32,4 +32,9 @@ jobs:
         run: |
           args=(--annotate --max-files "$MAX_FILES")
           [ -n "$PATTERN" ] && args+=(--pattern "$PATTERN")
-          python -m clinics.sis_probe "${args[@]}"
+          python -m clinics.sis_probe "${args[@]}" --dump "$RUNNER_TEMP/sis"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sis-sheets
+          path: ${{ runner.temp }}/sis
+          retention-days: 3
