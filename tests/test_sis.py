@@ -101,7 +101,7 @@ def test_financials_and_newest_file():
     head = ["Cód.", "Isapre", "Estándar Legal de Patrimonio\n(veces)", None, "Estándar Legal de Liquidez (veces)", None]
     head += ["Estándar Legal de Garantía (%)", None]
     book = {
-        "Indic Fin comparados Isapre": sheet(
+        "Indic. Fin. comparados Isapre": sheet(
             [
                 ["Cód.", "Isapre", "Liquidez", None, "Endeudamiento", None, "Rentabilidad del Capital", None],
                 [None, None, 2025, 2026, 2025, 2026, 2025, 2026],

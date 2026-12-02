@@ -108,7 +108,7 @@ def read_book(content: bytes) -> dict[str, pd.DataFrame]:
 
 def _sheet(book: dict[str, pd.DataFrame], pattern: str) -> pd.DataFrame:
     for name, df in book.items():
-        if re.search(pattern, str(name), flags=re.I):
+        if re.search(pattern, re.sub(r"[\W_]+", " ", str(name)).strip(), flags=re.I):  # "Indic. Fin." = "Indic_Fin"
             return df.reset_index(drop=True)
     raise LayoutError(f"no sheet matching {pattern} among {list(book)[:20]}")
 
@@ -153,10 +153,10 @@ def _by_year(block: pd.DataFrame, label: str) -> pd.Series:
 
 
 def members(series_book: dict, month_book: dict | None) -> pd.DataFrame:
-    stock = _sheet(series_book, r"cartera.anual")
-    contracts = _sheet(series_book, r"suscripci.n.y.desahucios")
-    premium = _sheet(series_book, r"cotizaci.n.pactada")
-    wage = _sheet(series_book, r"renta.imponible.promedio")
+    stock = _sheet(series_book, r"cartera\W+anual")
+    contracts = _sheet(series_book, r"suscripci.n\W+y\W+desahucios")
+    premium = _sheet(series_book, r"cotizaci.n\W+pactada")
+    wage = _sheet(series_book, r"renta\W+imponible\W+promedio")
     out = pd.DataFrame(
         {
             "members": _by_year(_block(stock, r"^COTIZANTES VIGENTES"), "Total Sistema"),
@@ -232,7 +232,7 @@ def copay(services_book: dict) -> pd.DataFrame:
     Computed from the two amounts of the same year (units and price base cancel). The published
     percentage row is not used: for 2021 it disagrees with the amounts it is derived from.
     """
-    sheet = _sheet(services_book, r"resumen.prestaciones")
+    sheet = _sheet(services_book, r"resumen\W+prestaciones")
     block = _block(sheet, r"N. DE PRESTACIONES OTORGADAS")
     header = next(i for i in range(len(block)) if sum(_year(v) is not None for v in block.iloc[i]) >= 2)
 
@@ -279,14 +279,14 @@ def costs(irci_books: dict[int, dict]) -> pd.DataFrame:
 def financials(book: dict, as_of: str) -> pd.DataFrame:
     """Per-Isapre ratios and legal standards, same quarter this year and a year earlier."""
     specs = {
-        r"indic.fin.comparados.isapre": [
+        r"indic\W+fin\W+comparados\W+isapre": [
             ("Liquidez", "liquidity"),
             ("Endeudamiento", "leverage"),
             ("Rentabilidad del Capital", "return_on_equity"),
             ("Rentabilidad del Ingreso", "return_on_revenue"),
             ("Siniestralidad", "loss_ratio"),
         ],
-        r"est.ndares.legales.comparados": [
+        r"est.ndares\W+legales\W+comparados": [
             ("Patrimonio", "standard_equity"),
             ("Liquidez", "standard_liquidity"),
             ("Garantía", "standard_guarantee"),
