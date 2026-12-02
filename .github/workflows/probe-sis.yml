@@ -1,7 +1,8 @@
 name: Probe Superintendencia de Salud
 
-# Manual check: can GitHub-hosted runners download the Superintendencia de Salud's statistics,
-# and how are the spreadsheets laid out? Nothing is committed; results go to run annotations.
+# Manual check: can GitHub-hosted runners download the Superintendencia de Salud statistics, and how are
+# the spreadsheets laid out? Results go to run annotations and, sheet by sheet, to the scratch branch
+# explore/sis-sheets (force-pushed; delete it when done).
 on:
   workflow_dispatch:
     inputs:
@@ -13,7 +14,7 @@ on:
         default: "8"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   probe:
@@ -33,8 +34,14 @@ jobs:
           args=(--annotate --max-files "$MAX_FILES")
           [ -n "$PATTERN" ] && args+=(--pattern "$PATTERN")
           python -m clinics.sis_probe "${args[@]}" --dump "$RUNNER_TEMP/sis"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: sis-sheets
-          path: ${{ runner.temp }}/sis
-          retention-days: 3
+      - name: Push sheets to a scratch branch (explore/sis-sheets; delete it when done)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan explore/sis-sheets
+          git rm -rq --cached . || true
+          rm -rf ./* .github .gitignore
+          cp -r "$RUNNER_TEMP/sis" sis
+          git add sis
+          git commit -qm "Superintendencia sheets ($(date -u +%F))"
+          git push -f origin explore/sis-sheets
