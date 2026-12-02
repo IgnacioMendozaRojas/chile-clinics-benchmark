@@ -1,0 +1,9 @@
+year,index,source_index,annual_change
+2024,price_billed,IVUFI,0.025047
+2024,quantity_billed,ICI,0.0248727
+2024,coverage,ICO,-0.00155887
+2024,price_paid_by_isapre,IVUBI,0.0298593
+2025,price_billed,IVUFI,0.00513498
+2025,quantity_billed,ICI,0.0889209
+2025,coverage,ICO,-0.00229373
+2025,price_paid_by_isapre,IVUBI,0.00806409
