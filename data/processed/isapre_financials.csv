@@ -7,10 +7,10 @@ junio-2026,2025,Banmédica S.A.,liquidity,0.630811
 junio-2026,2025,Consalud S.A.,liquidity,0.80332
 junio-2026,2025,Esencial S.A.,liquidity,0.631064
 junio-2026,2025,Subtotal I. Abiertas,liquidity,0.580631
-junio-2026,2025,Isalud Ltda.,liquidity,1.49653
+junio-2026,2025,Isalud Ltda.,liquidity,1.496533
 junio-2026,2025,Fundación,liquidity,0.647463
 junio-2026,2025,Cruz Del Norte Ltda.,liquidity,0.849109
-junio-2026,2025,Subtotal I. Cerradas,liquidity,1.17166
+junio-2026,2025,Subtotal I. Cerradas,liquidity,1.171665
 junio-2026,2025,Total Sistema,liquidity,0.608365
 junio-2026,2026,Colmena Golden Cross S.A.,liquidity,0.549655
 junio-2026,2026,Cruz Blanca S.A.,liquidity,0.710223
@@ -20,37 +20,37 @@ junio-2026,2026,Banmédica S.A.,liquidity,0.765316
 junio-2026,2026,Consalud S.A.,liquidity,0.955128
 junio-2026,2026,Esencial S.A.,liquidity,0.730478
 junio-2026,2026,Subtotal I. Abiertas,liquidity,0.690131
-junio-2026,2026,Isalud Ltda.,liquidity,1.7538
+junio-2026,2026,Isalud Ltda.,liquidity,1.753799
 junio-2026,2026,Fundación,liquidity,0.749743
 junio-2026,2026,Cruz Del Norte Ltda.,liquidity,0.816024
-junio-2026,2026,Subtotal I. Cerradas,liquidity,1.29961
+junio-2026,2026,Subtotal I. Cerradas,liquidity,1.299606
 junio-2026,2026,Total Sistema,liquidity,0.715158
-junio-2026,2025,Colmena Golden Cross S.A.,leverage,1.49548
-junio-2026,2025,Cruz Blanca S.A.,leverage,44.8585
+junio-2026,2025,Colmena Golden Cross S.A.,leverage,1.495478
+junio-2026,2025,Cruz Blanca S.A.,leverage,44.858538
 junio-2026,2025,Vida Tres S.A.,leverage,2.78006
-junio-2026,2025,Nueva Masvida S.A.,leverage,1.87252
-junio-2026,2025,Banmédica S.A.,leverage,5.63374
-junio-2026,2025,Consalud S.A.,leverage,1.39397
-junio-2026,2025,Esencial S.A.,leverage,1.55182
-junio-2026,2025,Subtotal I. Abiertas,leverage,2.3746
-junio-2026,2025,Isalud Ltda.,leverage,2.05819
-junio-2026,2025,Fundación,leverage,1.18596
-junio-2026,2025,Cruz Del Norte Ltda.,leverage,1.61031
-junio-2026,2025,Subtotal I. Cerradas,leverage,1.60364
-junio-2026,2025,Total Sistema,leverage,2.32086
-junio-2026,2026,Colmena Golden Cross S.A.,leverage,1.5282
-junio-2026,2026,Cruz Blanca S.A.,leverage,19.1969
-junio-2026,2026,Vida Tres S.A.,leverage,3.95216
-junio-2026,2026,Nueva Masvida S.A.,leverage,1.41258
-junio-2026,2026,Banmédica S.A.,leverage,3.4063
-junio-2026,2026,Consalud S.A.,leverage,1.46666
+junio-2026,2025,Nueva Masvida S.A.,leverage,1.872522
+junio-2026,2025,Banmédica S.A.,leverage,5.633743
+junio-2026,2025,Consalud S.A.,leverage,1.393971
+junio-2026,2025,Esencial S.A.,leverage,1.551824
+junio-2026,2025,Subtotal I. Abiertas,leverage,2.374603
+junio-2026,2025,Isalud Ltda.,leverage,2.058191
+junio-2026,2025,Fundación,leverage,1.185959
+junio-2026,2025,Cruz Del Norte Ltda.,leverage,1.610305
+junio-2026,2025,Subtotal I. Cerradas,leverage,1.603643
+junio-2026,2025,Total Sistema,leverage,2.320856
+junio-2026,2026,Colmena Golden Cross S.A.,leverage,1.528202
+junio-2026,2026,Cruz Blanca S.A.,leverage,19.196906
+junio-2026,2026,Vida Tres S.A.,leverage,3.952161
+junio-2026,2026,Nueva Masvida S.A.,leverage,1.412585
+junio-2026,2026,Banmédica S.A.,leverage,3.406297
+junio-2026,2026,Consalud S.A.,leverage,1.466661
 junio-2026,2026,Esencial S.A.,leverage,1.99961
-junio-2026,2026,Subtotal I. Abiertas,leverage,2.13321
-junio-2026,2026,Isalud Ltda.,leverage,1.47132
-junio-2026,2026,Fundación,leverage,1.10291
-junio-2026,2026,Cruz Del Norte Ltda.,leverage,1.58986
-junio-2026,2026,Subtotal I. Cerradas,leverage,1.29083
-junio-2026,2026,Total Sistema,leverage,2.07638
+junio-2026,2026,Subtotal I. Abiertas,leverage,2.133208
+junio-2026,2026,Isalud Ltda.,leverage,1.471318
+junio-2026,2026,Fundación,leverage,1.102914
+junio-2026,2026,Cruz Del Norte Ltda.,leverage,1.589855
+junio-2026,2026,Subtotal I. Cerradas,leverage,1.290834
+junio-2026,2026,Total Sistema,leverage,2.076378
 junio-2026,2025,Colmena Golden Cross S.A.,return_on_equity,0.029264
 junio-2026,2025,Cruz Blanca S.A.,return_on_equity,-0.740242
 junio-2026,2025,Vida Tres S.A.,return_on_equity,0.015377
@@ -65,7 +65,7 @@ junio-2026,2025,Cruz Del Norte Ltda.,return_on_equity,0.030141
 junio-2026,2025,Subtotal I. Cerradas,return_on_equity,0.029282
 junio-2026,2025,Total Sistema,return_on_equity,-0.018245
 junio-2026,2026,Colmena Golden Cross S.A.,return_on_equity,0.067829
-junio-2026,2026,Cruz Blanca S.A.,return_on_equity,5.51717
+junio-2026,2026,Cruz Blanca S.A.,return_on_equity,5.517174
 junio-2026,2026,Vida Tres S.A.,return_on_equity,-0.171399
 junio-2026,2026,Nueva Masvida S.A.,return_on_equity,0.03874
 junio-2026,2026,Banmédica S.A.,return_on_equity,0.027058
@@ -129,12 +129,12 @@ junio-2026,2026,Fundación,loss_ratio,0.836003
 junio-2026,2026,Cruz Del Norte Ltda.,loss_ratio,0.845967
 junio-2026,2026,Subtotal I. Cerradas,loss_ratio,0.951384
 junio-2026,2026,Total Sistema,loss_ratio,0.906008
-junio-2026,2025,Colmena Golden Cross S.A.,standard_equity,1.00633
+junio-2026,2025,Colmena Golden Cross S.A.,standard_equity,1.006329
 junio-2026,2025,Cruz Blanca S.A.,standard_equity,0.389749
 junio-2026,2025,Vida Tres S.A.,standard_equity,0.534329
 junio-2026,2025,Nueva Masvida S.A.,standard_equity,0.482708
 junio-2026,2025,Banmédica S.A.,standard_equity,0.411981
-junio-2026,2025,Consalud S.A.,standard_equity,1.06237
+junio-2026,2025,Consalud S.A.,standard_equity,1.062369
 junio-2026,2025,Esencial S.A.,standard_equity,0.694089
 junio-2026,2025,Subtotal I. Abiertas,standard_equity,0.682072
 junio-2026,2025,Isalud Ltda.,standard_equity,0.521974
@@ -145,9 +145,9 @@ junio-2026,2025,Total Sistema,standard_equity,0.679857
 junio-2026,2026,Colmena Golden Cross S.A.,standard_equity,0.964769
 junio-2026,2026,Cruz Blanca S.A.,standard_equity,0.393658
 junio-2026,2026,Vida Tres S.A.,standard_equity,0.393666
-junio-2026,2026,Nueva Masvida S.A.,standard_equity,1.03822
+junio-2026,2026,Nueva Masvida S.A.,standard_equity,1.038215
 junio-2026,2026,Banmédica S.A.,standard_equity,0.470927
-junio-2026,2026,Consalud S.A.,standard_equity,1.5391
+junio-2026,2026,Consalud S.A.,standard_equity,1.539099
 junio-2026,2026,Esencial S.A.,standard_equity,0.500098
 junio-2026,2026,Subtotal I. Abiertas,standard_equity,0.807963
 junio-2026,2026,Isalud Ltda.,standard_equity,0.809031
@@ -155,55 +155,55 @@ junio-2026,2026,Fundación,standard_equity,0.95279
 junio-2026,2026,Cruz Del Norte Ltda.,standard_equity,0.403475
 junio-2026,2026,Subtotal I. Cerradas,standard_equity,0.854223
 junio-2026,2026,Total Sistema,standard_equity,0.810058
-junio-2026,2025,Colmena Golden Cross S.A.,standard_liquidity,1.10416
+junio-2026,2025,Colmena Golden Cross S.A.,standard_liquidity,1.104161
 junio-2026,2025,Cruz Blanca S.A.,standard_liquidity,0.964241
-junio-2026,2025,Vida Tres S.A.,standard_liquidity,1.47658
+junio-2026,2025,Vida Tres S.A.,standard_liquidity,1.476576
 junio-2026,2025,Nueva Masvida S.A.,standard_liquidity,0.988539
 junio-2026,2025,Banmédica S.A.,standard_liquidity,0.952232
-junio-2026,2025,Consalud S.A.,standard_liquidity,1.0793
+junio-2026,2025,Consalud S.A.,standard_liquidity,1.079303
 junio-2026,2025,Esencial S.A.,standard_liquidity,0.822445
-junio-2026,2025,Subtotal I. Abiertas,standard_liquidity,1.04864
-junio-2026,2025,Isalud Ltda.,standard_liquidity,1.6796
+junio-2026,2025,Subtotal I. Abiertas,standard_liquidity,1.048638
+junio-2026,2025,Isalud Ltda.,standard_liquidity,1.679596
 junio-2026,2025,Fundación,standard_liquidity,1.53166
-junio-2026,2025,Cruz Del Norte Ltda.,standard_liquidity,1.61515
-junio-2026,2025,Subtotal I. Cerradas,standard_liquidity,1.62425
-junio-2026,2025,Total Sistema,standard_liquidity,1.07859
-junio-2026,2026,Colmena Golden Cross S.A.,standard_liquidity,1.22013
+junio-2026,2025,Cruz Del Norte Ltda.,standard_liquidity,1.615155
+junio-2026,2025,Subtotal I. Cerradas,standard_liquidity,1.624246
+junio-2026,2025,Total Sistema,standard_liquidity,1.078589
+junio-2026,2026,Colmena Golden Cross S.A.,standard_liquidity,1.220132
 junio-2026,2026,Cruz Blanca S.A.,standard_liquidity,0.955587
 junio-2026,2026,Vida Tres S.A.,standard_liquidity,0.903157
 junio-2026,2026,Nueva Masvida S.A.,standard_liquidity,1.08068
 junio-2026,2026,Banmédica S.A.,standard_liquidity,0.889077
-junio-2026,2026,Consalud S.A.,standard_liquidity,1.57915
+junio-2026,2026,Consalud S.A.,standard_liquidity,1.579153
 junio-2026,2026,Esencial S.A.,standard_liquidity,0.837035
-junio-2026,2026,Subtotal I. Abiertas,standard_liquidity,1.11684
-junio-2026,2026,Isalud Ltda.,standard_liquidity,1.92472
-junio-2026,2026,Fundación,standard_liquidity,1.78532
-junio-2026,2026,Cruz Del Norte Ltda.,standard_liquidity,1.56075
-junio-2026,2026,Subtotal I. Cerradas,standard_liquidity,1.85581
-junio-2026,2026,Total Sistema,standard_liquidity,1.14994
-junio-2026,2025,Colmena Golden Cross S.A.,standard_guarantee,1.04432
-junio-2026,2025,Cruz Blanca S.A.,standard_guarantee,1.00359
-junio-2026,2025,Vida Tres S.A.,standard_guarantee,1.10976
-junio-2026,2025,Nueva Masvida S.A.,standard_guarantee,1.08858
-junio-2026,2025,Banmédica S.A.,standard_guarantee,1.03123
-junio-2026,2025,Consalud S.A.,standard_guarantee,1.00927
-junio-2026,2025,Esencial S.A.,standard_guarantee,1.13266
-junio-2026,2025,Subtotal I. Abiertas,standard_guarantee,1.03869
-junio-2026,2025,Isalud Ltda.,standard_guarantee,1.12695
-junio-2026,2025,Fundación,standard_guarantee,1.05184
-junio-2026,2025,Cruz Del Norte Ltda.,standard_guarantee,1.20818
-junio-2026,2025,Subtotal I. Cerradas,standard_guarantee,1.08859
-junio-2026,2025,Total Sistema,standard_guarantee,1.04024
+junio-2026,2026,Subtotal I. Abiertas,standard_liquidity,1.116843
+junio-2026,2026,Isalud Ltda.,standard_liquidity,1.924716
+junio-2026,2026,Fundación,standard_liquidity,1.785317
+junio-2026,2026,Cruz Del Norte Ltda.,standard_liquidity,1.560748
+junio-2026,2026,Subtotal I. Cerradas,standard_liquidity,1.855809
+junio-2026,2026,Total Sistema,standard_liquidity,1.149944
+junio-2026,2025,Colmena Golden Cross S.A.,standard_guarantee,1.044315
+junio-2026,2025,Cruz Blanca S.A.,standard_guarantee,1.003587
+junio-2026,2025,Vida Tres S.A.,standard_guarantee,1.109765
+junio-2026,2025,Nueva Masvida S.A.,standard_guarantee,1.088576
+junio-2026,2025,Banmédica S.A.,standard_guarantee,1.031229
+junio-2026,2025,Consalud S.A.,standard_guarantee,1.009269
+junio-2026,2025,Esencial S.A.,standard_guarantee,1.132661
+junio-2026,2025,Subtotal I. Abiertas,standard_guarantee,1.038693
+junio-2026,2025,Isalud Ltda.,standard_guarantee,1.126955
+junio-2026,2025,Fundación,standard_guarantee,1.051841
+junio-2026,2025,Cruz Del Norte Ltda.,standard_guarantee,1.208176
+junio-2026,2025,Subtotal I. Cerradas,standard_guarantee,1.088588
+junio-2026,2025,Total Sistema,standard_guarantee,1.040237
 junio-2026,2026,Colmena Golden Cross S.A.,standard_guarantee,1.00453
-junio-2026,2026,Cruz Blanca S.A.,standard_guarantee,1.06828
-junio-2026,2026,Vida Tres S.A.,standard_guarantee,1.18371
-junio-2026,2026,Nueva Masvida S.A.,standard_guarantee,1.10937
-junio-2026,2026,Banmédica S.A.,standard_guarantee,1.00242
-junio-2026,2026,Consalud S.A.,standard_guarantee,1.01567
-junio-2026,2026,Esencial S.A.,standard_guarantee,1.15225
-junio-2026,2026,Subtotal I. Abiertas,standard_guarantee,1.0422
-junio-2026,2026,Isalud Ltda.,standard_guarantee,1.04084
-junio-2026,2026,Fundación,standard_guarantee,1.09787
-junio-2026,2026,Cruz Del Norte Ltda.,standard_guarantee,1.153
-junio-2026,2026,Subtotal I. Cerradas,standard_guarantee,1.07828
-junio-2026,2026,Total Sistema,standard_guarantee,1.04332
+junio-2026,2026,Cruz Blanca S.A.,standard_guarantee,1.068276
+junio-2026,2026,Vida Tres S.A.,standard_guarantee,1.183708
+junio-2026,2026,Nueva Masvida S.A.,standard_guarantee,1.109373
+junio-2026,2026,Banmédica S.A.,standard_guarantee,1.002416
+junio-2026,2026,Consalud S.A.,standard_guarantee,1.015669
+junio-2026,2026,Esencial S.A.,standard_guarantee,1.152254
+junio-2026,2026,Subtotal I. Abiertas,standard_guarantee,1.042201
+junio-2026,2026,Isalud Ltda.,standard_guarantee,1.040837
+junio-2026,2026,Fundación,standard_guarantee,1.097875
+junio-2026,2026,Cruz Del Norte Ltda.,standard_guarantee,1.153004
+junio-2026,2026,Subtotal I. Cerradas,standard_guarantee,1.078278
+junio-2026,2026,Total Sistema,standard_guarantee,1.043316
