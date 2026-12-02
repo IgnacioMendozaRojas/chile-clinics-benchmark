@@ -1,0 +1,13 @@
+,1,2
+3,,FICHA METADATOS
+7,ITEM,DETALLE
+9,Título,Estadística Mensual de Suscripciones y Desahucios del Sistema Isapre.
+10,Resumen,"Contiene información de las Suscripciones y Desahucios de Contrato del Sistema Isapre, efectuados en cada mes del año 2026: Contratos suscritos y Desahucios según su causal, por Sexo del Cotizante e Isapre."
+11,Fuente de Información,"Archivos Maestros de Cotizantes y Cargas de Isapres, Contratos y Cotizaciones de Salud. "
+12,Cobertura,Nacional.
+13,Universo,"Cotizantes del Sistema Isapre, con un movimiento contractual de Suscripción o Término de Contrato."
+14,Frecuencia de Publicación,Mensual.
+15,Periodo de Análisis de la Estadística,Mensual. La estadística presenta información correspondiente a cada mes calendario del año en curso.
+16,Área Responsable,Unidad de Datos y Estadísticas.
+17,Modo de Recolección de Datos,"Registro administrativo. Información proporcionada por las Instituciones de Salud Previsional, vía extranet."
+18,Palabras Claves,"Cotizantes, Isapres, Suscripciones, Desahucios, Términos de Contrato."

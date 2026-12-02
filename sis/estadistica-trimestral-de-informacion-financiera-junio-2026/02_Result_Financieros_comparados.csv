@@ -1,0 +1,154 @@
+,0,1,2,3,4,5
+1,CUADRO N° 1,,,,,
+2,RESULTADOS FINANCIEROS COMPARADOS DEL SISTEMA ISAPRE,,,,,
+3,JUNIO 2026,,,,,
+5,Variables seleccionadas,2025,,2026,,Diferencia en monto
+6,,Valores,Porcentaje del Ingreso actividades ordinarias,Valores,Porcentaje del Ingreso actividades ordinarias,
+7,Nº de isapres en operación,10,,10,,
+8,Estado de resultados por función (en millones de pesos $),,,,,
+9,Ingresos de actividades ordinarias,2145313.524,1,2264636.34,1,119322.816
+10,Costos de ventas (-),1982303.712,0.924016,2051779.092,0.906008,69475.38
+11,Ganancia bruta,163009.812,0.075984,212857.248,0.093992,49847.436
+12,Gastos de administración y otros gastos por función (-),189957.194,0.088545,214788.506,0.094845,24831.312
+13,Otros ítems de ingresos y egresos (2),13825.027,0.006444,39962.931,0.017647,26137.904
+14,Ganancia (pérdida) antes de impuestos,-13122.355,-0.006117,38031.673,0.016794,51154.028
+15,Gasto por impuestos a las ganancias (-),-6765.619,-0.003154,5237.573,0.002313,12003.192
+16,Ganancia (pérdida),-6356.736,-0.002963,32794.1,0.014481,39150.836
+17,Estructura del ingreso actividades ordinarias (en millones de pesos $),,,,,
+18,Cotización legal 7%,1481805.966,0.690718,1535417.994,0.677998,53612.028
+19,Cotización adicional voluntaria,613873.805,0.286146,680310.212,0.300406,66436.407
+20,Aporte adicional,47571.399,0.022175,46272.952,0.020433,-1298.447
+21,Ingresos por Fondo Compensación,2062.354,0.000961,2635.182,0.001164,572.828
+22,Otros Ingresos,0,,0,,0
+23,Total ingreso actividades ordinarias,2145313.524,1,2264636.34,1,119322.816
+24,Estructura del costo de ventas (en millones de pesos $),,,,,
+25,Prestaciones de salud,1512095.28,0.704837,1603756.373,0.708174,91661.093
+26,Subsidios incapacidad laboral,392209.211,0.182821,305741.441,0.135007,-86467.77
+27,Prestaciones ocurridas y no liquidadas,5459.863,0.002545,40528.158,0.017896,35068.295
+28,Prestaciones en litigio ,-2623.652,-0.001223,-1239.217,-0.000547,1384.435
+29,Egresos Fondo Compensación,2299.318,0.001072,2896.846,0.001279,597.528
+30,Otros costos,72863.692,0.033964,100095.491,0.044199,27231.799
+31,Total costo de ventas,1982303.712,0.924016,2051779.092,0.906008,69475.38
+32,Estructura del gasto de administración y ventas (en millones de pesos $),,,,,
+33,Publicidad,1952.253,0.00091,4271.268,0.001886,2319.015
+34,Deterioro por Deudores de Cotizaciones,2474.2,0.001153,2924.055,0.001291,449.855
+35,Deterioro por Deudores de Préstamos de Salud,1973.429,0.00092,2321.763,0.001025,348.334
+36,Remuneraciones del Personal,64770.153,0.030191,73853.184,0.032611,9083.031
+37,Remuneraciones y comisiones del Personal de ventas,59533.744,0.027751,65406.738,0.028882,5872.994
+38,Otros,59253.415,0.02762,66011.498,0.029149,6758.083
+39,Total gasto de administración y ventas,189957.194,0.088545,214788.506,0.094845,24831.312
+40,Indicadores financieros,,,,,
+41,Liquidez (veces),0.608365,,0.715158,,
+42,Endeudamiento (veces),2.320856,,2.076378,,
+43,Rentabilidad del Capital y Reservas (%),-0.018245,,0.084204,,
+44,Indicadores promedio mensual (en pesos $) (3),,,,,
+45,Cotización total por cotizante,225498.446811,,243077.912058,,17579.465247
+46,Cotización adicional voluntaria por cotizante,64525.575407,,73022.049043,,8496.473636
+47,Cotización total por beneficiario,138449.037484,,150866.619088,,12417.581604
+48,Renta imponible promedio por cotizante,2225082.321933,,2354374.856859,,129292.534926
+49,Costo de ventas por beneficiario,127929.105866,,136686.393863,,8757.287997
+50,Costo en prestaciones por beneficiario,97583.935289,,106839.803619,,9255.868331
+51,Costo en subsidios por cotizante,41225.940598,,32817.18561,,-8408.754989
+52,Gasto de administración y otros gastos por función por beneficiario,12258.996356,,14308.882688,,2049.886332
+56,CUADRO N° 1.a,,,,,
+57,RESULTADOS FINANCIEROS COMPARADOS DE LAS ISAPRES ABIERTAS,,,,,
+58,JUNIO 2026,,,,,
+60,Variables seleccionadas,2025,,2026,,Diferencia en monto
+61,,Valores,Porcentaje del Ingreso actividades ordinarias,Valores,Porcentaje del Ingreso actividades ordinarias,
+62,Nº de isapres en operación,7,,7,,
+63,Estado de resultados por función (en millones de pesos $),,,,,
+64,Ingresos de actividades ordinarias,2054516.265,1,2168696.772,1,114180.507
+65,Costos de ventas (-),1894721.145,0.922223,1960503.764,0.904001,65782.619
+66,Ganancia bruta,159795.12,0.077777,208193.008,0.095999,48397.888
+67,Gastos de administración y otros gastos por función (-),180666.763,0.087936,205311.095,0.09467,24644.332
+68,Otros ítems de ingresos y egresos (2),7007.25,0.003411,30603.463,0.014111,23596.213
+69,Ganancia (pérdida) antes de impuestos,-13864.393,-0.006748,33485.376,0.01544,47349.769
+70,Gasto por impuestos a las ganancias (-),-6829.257,-0.003324,4750.64,0.002191,11579.897
+71,Ganancia (pérdida),-7035.136,-0.003424,28734.736,0.01325,35769.872
+72,Estructura del ingreso actividades ordinarias (en millones de pesos $),,,,,
+73,Cotización legal 7%,1442114.712,0.701924,1490038.574,0.687066,47923.862
+74,Cotización adicional voluntaria,608072.944,0.295969,674829.509,0.311168,66756.565
+75,Aporte adicional,2266.255,0.001103,1193.507,0.00055,-1072.748
+76,Ingresos por Fondo Compensación,2062.354,0.001004,2635.182,0.001215,572.828
+77,Otros Ingresos,0,,0,,0
+78,Total ingreso actividades ordinarias,2054516.265,1,2168696.772,1,114180.507
+79,Estructura del costo de ventas (en millones de pesos $),,,,,
+80,Prestaciones de salud,1436446.895,0.699166,1522172.754,0.701884,85725.859
+81,Subsidios incapacidad laboral,381918.389,0.185892,297205.075,0.137043,-84713.314
+82,Prestaciones ocurridas y no liquidadas,5068.282,0.002467,40626.08,0.018733,35557.798
+83,Prestaciones en litigio ,-2562.36,-0.001247,-1234.216,-0.000569,1328.144
+84,Egresos Fondo Compensación,2299.318,0.001119,2896.846,0.001336,597.528
+85,Otros costos,71550.621,0.034826,98837.225,0.045574,27286.604
+86,Total costo de ventas,1894721.145,0.922223,1960503.764,0.904001,65782.619
+87,Estructura del gasto de administración y ventas (en millones de pesos $),,,,,
+88,Publicidad,1952.253,0.00095,4271.268,0.00197,2319.015
+89,Deterioro por Deudores de Cotizaciones,2473.933,0.001204,2920.825,0.001347,446.892
+90,Deterioro por Deudores de Préstamos de Salud,1712.451,0.000834,1889.078,0.000871,176.627
+91,Remuneraciones del Personal,59506.21,0.028964,68370.267,0.031526,8864.057
+92,Remuneraciones y comisiones del Personal de ventas,59218.428,0.028824,65067.053,0.030003,5848.625
+93,Otros,55803.488,0.027161,62792.604,0.028954,6989.116
+94,Total gasto de administración y ventas,180666.763,0.087936,205311.095,0.09467,24644.332
+95,Indicadores financieros,,,,,
+96,Liquidez (veces),0.580631,,0.690131,,
+97,Endeudamiento (veces),2.374603,,2.133208,,
+98,Rentabilidad del Capital y Reservas (%),-0.02163,,0.078718,,
+99,Indicadores promedio mensual (en pesos $),,,,,
+100,Cotización total por cotizante,221155.1457,,238387.878222,,17232.732522
+101,Cotización adicional voluntaria por cotizante,65455.047895,,74178.731157,,8723.683262
+102,Cotización total por beneficiario,136316.36778,,148494.973574,,12178.605794
+103,Renta imponible promedio por cotizante,2217630.736464,,2339832.703152,,122201.966688
+104,Costo de ventas por beneficiario,125714.022733,,134239.584983,,8525.56225
+105,Costo en prestaciones por beneficiario,95307.701658,,104226.190493,,8918.488835
+106,Costo en subsidios por cotizante,41110.999413,,32669.429927,,-8441.569486
+107,Gasto de administración y otros gastos por función por beneficiario,11987.170572,,14058.058287,,2070.887715
+111,CUADRO N° 1.b,,,,,
+112,RESULTADOS FINANCIEROS COMPARADOS DE LAS ISAPRES CERRADAS,,,,,
+113,JUNIO 2026,,,,,
+115,Variables seleccionadas,2025,,2026,,Diferencia en monto
+116,,Valores,Porcentaje del Ingreso actividades ordinarias,Valores,Porcentaje del Ingreso actividades ordinarias,
+117,Nº de isapres en operación,3,,3,,
+118,Estado de resultados por función (en millones de pesos $),,,,,
+119,Ingresos de actividades ordinarias,90797.259,1,95939.568,1,5142.309
+120,Costos de ventas (-),87582.567,0.964595,91275.328,0.951384,3692.761
+121,Ganancia bruta,3214.692,0.035405,4664.24,0.048616,1449.548
+122,Gastos de administración y otros gastos por función (-),9290.431,0.102321,9477.411,0.098785,186.98
+123,Otros ítems de ingresos y egresos (2),6817.777,0.075088,9359.468,0.097556,2541.691
+124,Ganancia (pérdida) antes de impuestos,742.038,0.008172,4546.297,0.047387,3804.259
+125,Gasto por impuestos a las ganancias (-),63.638,0.000701,486.933,0.005075,423.295
+126,Ganancia (pérdida),678.4,0.007472,4059.364,0.042312,3380.964
+127,Estructura del ingreso actividades ordinarias (en millones de pesos $),,,,,
+128,Cotización legal 7%,39691.254,0.437142,45379.42,0.473,5688.166
+129,Cotización adicional voluntaria,5800.861,0.063888,5480.703,0.057127,-320.158
+130,Aporte adicional,45305.144,0.49897,45079.445,0.469873,-225.699
+131,Ingresos por Fondo Compensación,0,,0,,0
+132,Otros Ingresos,0,,0,,0
+133,Total ingreso actividades ordinarias,90797.259,1,95939.568,1,5142.309
+134,Estructura del costo de ventas (en millones de pesos $),,,,,
+135,Prestaciones de salud,75648.385,0.833157,81583.619,0.850365,5935.234
+136,Subsidios incapacidad laboral,10290.822,0.113338,8536.366,0.088976,-1754.456
+137,Prestaciones ocurridas y no liquidadas,391.581,0.004313,-97.922,-0.001021,-489.503
+138,Prestaciones en litigio ,-61.292,-0.000675,-5.001,-5.2e-05,56.291
+139,Egresos Fondo Compensación,0,,0,,0
+140,Otros costos,1313.071,0.014462,1258.266,0.013115,-54.805
+141,Total costo de ventas,87582.567,0.964595,91275.328,0.951384,3692.761
+142,Estructura del gasto de administración y ventas (en millones de pesos $),,,,,
+143,Publicidad,0,,0,,0
+144,Deterioro por Deudores de Cotizaciones,0.267,3e-06,3.23,3.4e-05,2.963
+145,Deterioro por Deudores de Préstamos de Salud,260.978,0.002874,432.685,0.00451,171.707
+146,Remuneraciones del Personal,5263.943,0.057975,5482.917,0.05715,218.974
+147,Remuneraciones y comisiones del Personal de ventas,315.316,0.003473,339.685,0.003541,24.369
+148,Otros,3449.927,0.037996,3218.894,0.033551,-231.033
+149,Total gasto de administración y ventas,9290.431,0.102321,9477.411,0.098785,186.98
+150,Indicadores financieros,,,,,
+151,Liquidez (veces),1.171665,,1.299606,,
+152,Endeudamiento (veces),1.603643,,1.290834,,
+153,Rentabilidad del Capital y Reservas (%),0.029282,,0.166181,,
+154,Indicadores promedio mensual (en pesos $),,,,,
+155,Cotización total por cotizante,405854.035643,,437762.391688,,31908.356045
+156,Cotización adicional voluntaria por cotizante,25929.228184,,25007.884686,,-921.343497
+157,Cotización total por beneficiario,214319.877352,,236107.792035,,21787.914683
+158,Renta imponible promedio por cotizante,2534509.426047,,2958023.300761,,423513.874714
+159,Costo de ventas por beneficiario,206731.846582,,224629.072349,,17897.225767
+160,Costo en prestaciones por beneficiario,178562.136938,,200777.724456,,22215.587518
+161,Costo en subsidios por cotizante,45998.873587,,38950.561008,,-7048.312579
+162,Gasto de administración y otros gastos por función por beneficiario,21929.340758,,23323.959364,,1394.618606

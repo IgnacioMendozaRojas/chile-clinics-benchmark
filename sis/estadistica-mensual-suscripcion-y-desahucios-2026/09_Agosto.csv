@@ -1,0 +1,74 @@
+,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14
+1,CUADRO N° 1,,,,,,,,,,,,,,
+2,SUSCRIPCIONES Y DESAHUCIOS POR ISAPRE - SISTEMA ISAPRE,,,,,,,,,,,,,,
+3,AGOSTO 2026,,,,,,,,,,,,,,
+5,Cód.,Isapre,N° Contratos Suscritos,"N°
+Desahucios Voluntarios",N° Desahucios por parte de la Isapre,,,,,,N° Total Desahucios por parte de la Isapre,N° Desahucios Mutuo Acuerdo,"S/I Causa Desahucio
+(7)",N° Total Desahucios,Variación Neta Suscripciones-Desahucios
+6,,,,,Falsear información (1),No pago cotizaciones (2),Obtener beneficios no corresponden (3),"Omitir familiar
+(4)","Pérdida relación laboral
+(5)","Fallecimiento afiliado
+(6)",,,,,
+7,67,Colmena Golden Cross S.A.,4557,3007,1,490,28,0,0,55,574,142,0,3723,834
+8,78,Cruz Blanca S.A.,2292,2326,22,218,28,0,0,24,292,0,0,2618,-326
+9,80,Vida Tres S.A.,635,539,9,80,0,0,18,0,107,2,2,650,-15
+10,81,Nueva Masvida S.A.,3771,2710,0,270,43,0,0,15,328,0,0,3038,733
+11,99,Banmédica S.A.,3108,2972,34,357,0,0,109,0,500,2,11,3485,-377
+12,107,Consalud S.A.,3567,3148,16,366,85,0,0,65,532,3,0,3683,-116
+13,108,Esencial S.A.,1252,337,21,49,0,0,0,0,70,0,0,407,845
+14,-,Subtotal I. Abiertas,19182,15039,103,1830,184,0,127,159,2403,149,13,17604,1578
+15,63,Isalud Ltda.,25,17,0,3,0,0,13,25,41,0,0,58,-33
+16,76,Fundación,2,46,0,0,0,0,0,0,0,0,29,75,-73
+17,94,Cruz Del Norte Ltda.,1,1,0,0,0,0,5,0,5,0,0,6,-5
+18,-,Subtotal I. Cerradas,28,64,0,3,0,0,18,25,46,0,29,139,-111
+19,-,Total Sistema,19210,15103,103,1833,184,0,145,184,2449,149,42,17743,1467
+20,-,Cotizantes Hombres,11862,9500,53,1279,100,0,110,121,1663,92,18,11273,589
+21,-,Cotizantes Mujeres,7348,5603,50,554,84,0,35,63,786,57,24,6470,878
+22,-,Cotizantes S/I Sexo,0,0,0,0,0,0,0,0,0,0,0,0,0
+25,CUADRO N° 2,,,,,,,,,,,,,,
+26,SUSCRIPCIONES Y DESAHUCIOS POR ISAPRE - COTIZANTES HOMBRES,,,,,,,,,,,,,,
+27,AGOSTO 2026,,,,,,,,,,,,,,
+29,Cód.,Isapre,N° Contratos Suscritos,"N°
+Desahucios Voluntarios",N° Desahucios por parte de la Isapre,,,,,,N° Total Desahucios por parte de la Isapre,N° Desahucios Mutuo Acuerdo,"S/I
+(7)",N° Total Desahucios,Variación Neta Suscripciones-Desahucios
+30,,,,,Falsear información (1),No pago cotizaciones (2),Obtener beneficios no corresponden (3),"Omitir familiar
+(4)","Pérdida relación laboral
+(5)","Fallecimiento afiliado
+(6)",,,,,
+31,67,Colmena Golden Cross S.A.,2712,1731,0,317,10,0,0,36,363,91,0,2185,527
+32,78,Cruz Blanca S.A.,1452,1458,10,147,13,0,0,14,184,0,0,1642,-190
+33,80,Vida Tres S.A.,353,304,5,49,0,0,14,0,68,0,1,373,-20
+34,81,Nueva Masvida S.A.,2478,1853,0,207,28,0,0,7,242,0,0,2095,383
+35,99,Banmédica S.A.,1862,1844,23,251,0,0,82,0,356,0,4,2204,-342
+36,107,Consalud S.A.,2275,2100,11,276,49,0,0,44,380,1,0,2481,-206
+37,108,Esencial S.A.,726,180,4,31,0,0,0,0,35,0,0,215,511
+38,-,Subtotal I. Abiertas,11858,9470,53,1278,100,0,96,101,1628,92,5,11195,663
+39,63,Isalud Ltda.,3,9,0,1,0,0,11,20,32,0,0,41,-38
+40,76,Fundación,0,20,0,0,0,0,0,0,0,0,13,33,-33
+41,94,Cruz Del Norte Ltda.,1,1,0,0,0,0,3,0,3,0,0,4,-3
+42,-,Subtotal I. Cerradas,4,30,0,1,0,0,14,20,35,0,13,78,-74
+43,-,Total Sistema,11862,9500,53,1279,100,0,110,121,1663,92,18,11273,589
+46,CUADRO N° 3,,,,,,,,,,,,,,
+47,SUSCRIPCIONES Y DESAHUCIOS POR ISAPRE - COTIZANTES MUJERES,,,,,,,,,,,,,,
+48,AGOSTO 2026,,,,,,,,,,,,,,
+50,Cód.,Isapre,N° Contratos Suscritos,"N°
+Desahucios Voluntarios",N° Desahucios por parte de la Isapre,,,,,,N° Total Desahucios por parte de la Isapre,N° Desahucios Mutuo Acuerdo,"S/I
+(7)",N° Total Desahucios,Variación Neta Suscripciones-Desahucios
+51,,,,,Falsear información (1),No pago cotizaciones (2),Obtener beneficios no corresponden (3),"Omitir familiar
+(4)","Pérdida relación laboral
+(5)","Fallecimiento afiliado
+(6)",,,,,
+52,67,Colmena Golden Cross S.A.,1845,1276,1,173,18,0,0,19,211,51,0,1538,307
+53,78,Cruz Blanca S.A.,840,868,12,71,15,0,0,10,108,0,0,976,-136
+54,80,Vida Tres S.A.,282,235,4,31,0,0,4,0,39,2,1,277,5
+55,81,Nueva Masvida S.A.,1293,857,0,63,15,0,0,8,86,0,0,943,350
+56,99,Banmédica S.A.,1246,1128,11,106,0,0,27,0,144,2,7,1281,-35
+57,107,Consalud S.A.,1292,1048,5,90,36,0,0,21,152,2,0,1202,90
+58,108,Esencial S.A.,526,157,17,18,0,0,0,0,35,0,0,192,334
+59,-,Subtotal I. Abiertas,7324,5569,50,552,84,0,31,58,775,57,8,6409,915
+60,63,Isalud Ltda.,22,8,0,2,0,0,2,5,9,0,0,17,5
+61,76,Fundación,2,26,0,0,0,0,0,0,0,0,16,42,-40
+62,94,Cruz Del Norte Ltda.,0,0,0,0,0,0,2,0,2,0,0,2,-2
+63,-,Subtotal I. Cerradas,24,34,0,2,0,0,4,5,11,0,16,61,-37
+64,-,Total Sistema,7348,5603,50,554,84,0,35,63,786,57,24,6470,878
+67,Fecha extracción de información:,,2026-09-30 00:00:00,,,,,,,,,,,,

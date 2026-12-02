@@ -1,0 +1,66 @@
+,0,1,2,3,4,5,6,7,8,9,10
+1,CUADRO N° 1.4.1,,,,,,,,,,
+2,"ESTADO DE SITUACIÓN FINANCIERA CLASIFICADO DEL PERIODO, POR ISAPRE ABIERTA",,,,,,,,,,
+3,Montos en miles de pesos ($),,,,,,,,,,
+4,JUNIO 2026,,,,,,,,,,
+6,Rubro,Cód.,Cuentas de Activo,Colmena Golden Cross S.A.,Cruz Blanca S.A.,Vida Tres S.A.,Nueva Masvida S.A.,Banmédica S.A.,Consalud S.A.,Esencial S.A.,Total I. Abiertas
+8,Activos Corrientes,11010,Efectivo y Equivalentes al Efectivo,43166680,18398225,7038475,1435808,43208389,87656308,1531937,202435822
+9,,11020,Otros activos financieros,0,3404770,0,514634,195010,0,4636743,8751157
+10,,11030,Otros activos no financieros,14747083,10588638,3250615,4555395,22656205,16256123,3431677,75485736
+11,,11040,Deudores comerciales y otras cuentas por cobrar,49591565,23770439,16998982,8951761,40537668,20837318,919149,161606882
+12,,11050,Cuentas por Cobrar a Entidades Relacionadas,325816,187729,1188013,12960262,14230053,99708,499875,29491456
+13,,11060,Inventarios,78632,0,0,0,0,0,0,78632
+14,,11070,Activos por impuestos,2580659,13858082,83597,2649311,906452,254088,64847,20397036
+15,,11080,Total de activos corrientes distintos de los activos o grupos de activos para su disposición clasificados como mantenidos para la venta o como mantenidos para distribuir a los propietarios,110490435,70207883,28559682,31067171,121733777,125103545,11084228,498246721
+16,,11090,Activos o grupos de activos para su disposición clasificados como mantenidos para la venta ,0,3156606,0,0,0,11315687,0,14472293
+17,,11091,Activos o grupos de activos para su disposición clasificados como mantenidos para distribuir a los propietarios,0,0,0,0,0,0,0,0
+18,,11092,Activos o grupos de activos para su disposición clasificados como mantenidos para la venta o como mantenidos para distribuir a los propietarios,0,3156606,0,0,0,11315687,0,14472293
+19,,11000,Activos corrientes totales,110490435,73364489,28559682,31067171,121733777,136419232,11084228,512719014
+20,Activos No Corrientes,12010,Otros activos financieros,111689792,13316003,18104273,53981492,17103102,27550388,1616883,243361933
+21,,12020,Otros activos no financieros,5533432,14700752,11729367,8182454,27071610,41883774,5691954,114793343
+22,,12030,Derechos por cobrar,0,0,0,10281361,416875,3493708,45868,14237812
+23,,12040,Cuentas por Cobrar a Entidades Relacionadas,0,0,0,0,2329,0,0,2329
+24,,12050,Inversiones contabilizadas utilizando el método de la participación,0,0,0,0,0,0,0,0
+25,,12060,Activos intangibles distintos de la plusvalía,48793382,893374,0,5865945,5269039,2809700,10739499,74370939
+26,,12070,Plusvalía,83873834,0,0,0,0,0,0,83873834
+27,,12080,"Propiedades, Planta y Equipo, Neto",1340353,1300814,2225102,7500736,3850182,13278441,1128308,30623936
+28,,12090,Propiedad de inversión,0,0,0,0,0,289026,0,289026
+29,,12100,Activos por impuestos diferidos,34348372,29634133,12187601,5794923,41066041,28583960,7865712,159480742
+30,,12000,Total de activos no corrientes,285579165,59845076,44246343,91606911,94779178,117888997,27088224,721033894
+31,,10000,Total de activos,396069600,133209565,72806025,122674082,216512955,254308229,38172452,1233752908
+35,CUADRO N° 1.4.2,,,,,,,,,,
+36,"ESTADO DE SITUACIÓN FINANCIERA CLASIFICADO DEL PERIODO, POR ISAPRE ABIERTA",,,,,,,,,,
+37,Montos en miles de pesos ($),,,,,,,,,,
+38,JUNIO 2026,,,,,,,,,,
+40,Rubro,Cód.,Cuentas de Pasivo y Patrimonio,Colmena Golden Cross S.A.,Cruz Blanca S.A.,Vida Tres S.A.,Nueva Masvida S.A.,Banmédica S.A.,Consalud S.A.,Esencial S.A.,Total I. Abiertas
+42,Pasivos Corrientes,21010,Otros pasivos financieros,2494354,434170,699563,1880570,2769271,2043857,299010,10620795
+43,,21020,Cuentas comerciales y otras cuentas por pagar,121987909,69572385,31313411,42599994,85645212,92230508,6799120,450148539
+44,,21030,Cuentas por Pagar a Entidades Relacionadas,21,3149603,4708910,5670,32947319,7804259,4037422,52653204
+45,,21040,Otras provisiones,71025917,27370913,17129092,16576619,35152703,33550572,3515846,204321662
+46,,21050,Pasivos por Impuestos,2739991,0,0,2556239,0,0,0,5296230
+47,,21060,Provisiones por beneficios a los empleados,2769703,2240023,0,1710053,0,4234804,522540,11477123
+48,,21070,Otros pasivos no financieros,0,530693,278890,2089953,2548911,1689176,0,7137623
+49,,21071,Total de pasivos corrientes distintos de los pasivos incluidos en grupos de activos para su disposición clasificados como mantenidos para la venta,201017895,103297787,54129866,67419098,159063416,141553176,15173938,741655176
+50,,21072,Pasivos incluidos en grupos de activos para su disposición clasificados como mantenidos para la venta,0,0,0,0,0,1275073,0,1275073
+51,,21000,Pasivos corrientes totales,201017895,103297787,54129866,67419098,159063416,142828249,15173938,742930249
+52,Pasivos No Corrientes,22010,Otros pasivos financieros,5944618,731283,337837,4243230,1403442,8377856,272709,21310975
+53,,22020,Otras cuentas por pagar,0,0,0,164194,0,0,0,164194
+54,,22030,Cuentas por Pagar a Entidades Relacionadas,0,18002297,1387140,0,2022961,0,10000000,31412398
+55,,22040,Otras provisiones,0,4581798,2249312,0,4885968,3962,0,11721040
+56,,22050,Pasivo por impuestos diferidos,32446481,0,0,0,0,0,0,32446481
+57,,22060,Provisiones por beneficios a los empleados,0,0,0,0,0,0,0,0
+58,,22070,Otros pasivos no financieros,0,857,0,0,0,0,0,857
+59,,22000,Total de pasivos no corrientes,38391099,23316235,3974289,4407424,8312371,8381818,10272709,97055945
+60,,20000,Total pasivos,239408994,126614022,58104155,71826522,167375787,151210067,25446647,839986194
+61,Patrimonio,23010,Capital emitido,156000077,86427457,23271927,31199492,102373486,131295047,30214751,560782237
+62,,23020,Ganancias (pérdidas) acumuladas,-9937564,-85860401,-5528250,17210385,-54528429,-45218259,-15259615,-199122133
+63,,23030,Primas de emisión,0,0,0,0,0,0,0,0
+64,,23040,Acciones propias en cartera,0,0,0,0,0,0,0,0
+65,,23050,Otras participaciones en el patrimonio,0,0,0,0,0,0,0,0
+66,,23060,Otras reservas,647003,444969,-679,541317,-2393,1720707,20950,3371874
+67,,23070,Resultado del Ejercicio,9951090,5583518,-3041128,1896366,1294504,15300667,-2250281,28734736
+68,,23071,Dividendos Provisorios,0,0,0,0,0,0,0,0
+69,,23072,Patrimonio atribuible a los propietarios de la controladora,156660606,6595543,14701870,50847560,49137168,103098162,12725805,393766714
+70,,23073,Participaciones no controladoras,0,0,0,0,0,0,0,0
+71,,23000,Patrimonio total,156660606,6595543,14701870,50847560,49137168,103098162,12725805,393766714
+72,,24000,Total de patrimonio y pasivos,396069600,133209565,72806025,122674082,216512955,254308229,38172452,1233752908

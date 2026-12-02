@@ -1,0 +1,37 @@
+,1,2,3,4
+3,,"ESTADÍSTICA TRIMESTRAL DE INFORMACIÓN FINANCIERA DEL
+SISTEMA ISAPRE",,
+5,,JUNIO 2026,,
+7,NOTAS,,,
+9,N°,DESCRIPCIÓN,,
+11,1,Cada cuadro contiene la información del periodo indicado. Los cuadros con información comparada muestran los datos del periodo de la Estadística y del mismo periodo del año anterior.,,
+12,2,"Otros ítems de Ingresos y Egresos incluye: Ingresos y Costos Financieros, Otros Ingresos y Gastos, y Otras Ganancias o Pérdidas.",,
+13,3,"Los Indicadores promedio mensuales, incluidos en los Resultados Financieros Comparados, se calculan considerando el promedio de Cotizantes y Beneficiarios de los periodos considerados en la Estadística.",,
+14,4,"Los Indicadores financieros se definen como:
+
+- Liquidez: Activo Corriente / Pasivo Corriente
+
+- Endeudamiento: (Pasivo Corriente + Pasivo No Corriente) / Patrimonio 
+
+- Rentabilidad del Capital y Reservas: Ganancia o pérdida / (Capital emitido + ganancias acumuladas + Primas de emisión +
+  Acciones propias en cartera)
+
+- Rentabilidad del Ingreso: Ganancia o pérdida / Ingreso de actividades ordinarias
+
+- Siniestralidad: Costo de Ventas / Ingreso de actividades ordinarias",,
+15,5,El valor de la UF utilizado corresponde al del último día del periodo de la Estadística.,,
+16,6,"Los Estándares Legales mínimos que las Isapres deben mantener, son:
+
+- Patrimonio: >= 0,3 veces
+
+- Liquidez    : >= 0,8 veces 
+
+- Garantía   : equivalente al 100% del monto de las obligaciones señaladas en Art. 181 del DFL N°1,  de 2005, de Salud.
+
+Estos Estándares se calculan según está definido en la normativa vigente.",,
+17,7,"La categoría S/I corresponde a ""Sin dato disponible"" al momento de la elaboración del producto estadístico.",,
+18,8,"Fuente de Información: Superintendencia de Salud, Ficha Económica Financiera de Isapres (FEFI), Archivos Maestros de Cotizantes y Cargas de Isapres.",,
+19,9,Datos específicos del Periodo:,,
+20,,Valor UF al ,30-06-2026:,40820.31
+21,,Fecha máxima para enterar la Garantía Legal por deudas al 30-06-2026:,,2026-08-20 00:00:00
+22,10,Fecha extracción de la Información:,,2026-10-01 00:00:00

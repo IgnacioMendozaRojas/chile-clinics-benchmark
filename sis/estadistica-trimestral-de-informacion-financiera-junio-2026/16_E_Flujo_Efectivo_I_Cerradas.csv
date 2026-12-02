@@ -1,0 +1,71 @@
+,0,1,2,3,4,5,6
+1,CUADRO N° 1.11,,,,,,
+2,"ESTADO DE FLUJO DE EFECTIVO DIRECTO DEL PERIODO, POR ISAPRE CERRADA",,,,,,
+4,JUNIO 2026,,,,,,
+6,Rubro,Cód.,Cuentas,Isalud Ltda.,Fundación,Cruz Del Norte Ltda.,Total I. Cerradas
+8,Flujos de efectivo netos procedentes o utilizados en actividades de operación,Clases de cobros por actividades de operación,,,,,
+9,,40110,Cobros procedentes de las ventas de bienes y prestación de servicios,32442008,29259311,2182243,63883562
+10,,40120,"Cobros procedentes de regalías, cuotas, comisiones y otros ingresos de actividades ordinarias",0,0,0,0
+11,,40130,Cobros procedentes de contratos mantenidos con propósitos de intermediación o para negociar,0,0,0,0
+12,,40140,"Cobros procedentes de primas y prestaciones, anualidades y otros beneficios de pólizas suscritas",0,0,0,0
+13,,40150,Otros cobros por actividades de operación,0,0,44632,44632
+14,,Clases de pagos,,,,,
+15,,40160,Pagos a proveedores por el suministro de bienes y servicios,-88150002,-24689617,-2022093,-114861712
+16,,40170,Pagos procedentes de contratos mantenidos para intermediación o para negociar,0,0,0,0
+17,,40180,Pagos a y por cuenta de los empleados,-3410241,-3004813,-18450,-6433504
+18,,40190,"Pagos por primas y prestaciones, anualidades y otras obligaciones derivadas de las pólizas suscritas",0,0,0,0
+19,,40200,Otros pagos por actividades de operación,-1198566,-370931,-157039,-1726536
+20,,40210,Dividendos pagados,0,0,0,0
+21,,40220,Dividendos recibidos,0,0,0,0
+22,,40230,Intereses pagados,0,0,0,0
+23,,40240,Intereses recibidos,0,0,0,0
+24,,40250,Impuestos a las ganancias reembolsados (pagados),0,0,0,0
+25,,40260,Otras entradas (salidas) de efectivo,66578913,0,0,66578913
+26,,40000,Flujos de efectivo netos procedentes o utilizados en actividades de operación,6262112,1193950,29293,7485355
+27,Flujos de efectivo netos  procedentes o utilizados en actividades de inversión,41100,Flujos de efectivo procedentes de la pérdida de control de subsidiarias u otros negocios,0,0,0,0
+28,,41110,Flujos de efectivo utilizados para obtener el control de subsidiarias u otros negocios,0,0,0,0
+29,,41120,Flujos de efectivo utilizados en la compra de participaciones no controladoras,0,0,0,0
+30,,41130,Otros cobros por la venta de patrimonio o instrumentos de deuda de otras entidades,0,0,0,0
+31,,41140,Otros pagos para adquirir patrimonio o instrumentos de deuda de otras entidades,0,0,0,0
+32,,41150,Otros cobros por la venta de participaciones en negocios conjuntos,0,0,0,0
+33,,41160,Otros pagos para adquirir participaciones en negocios conjuntos,0,0,0,0
+34,,41170,Préstamos a entidades relacionadas,0,0,0,0
+35,,41180,"Importes procedentes de la venta de propiedades, planta y equipo",100,0,0,100
+36,,41190,"Compras de propiedades, planta y equipo",-34283,-30838,0,-65121
+37,,41200,Importes procedentes de ventas de activos intangibles,0,0,0,0
+38,,41210,Compras de activos intangibles,0,-20742,0,-20742
+39,,41220,Importes procedentes de otros activos a largo plazo,0,0,0,0
+40,,41230,Compras de otros activos a largo plazo,-100000,0,0,-100000
+41,,41240,Importes procedentes de subvenciones del gobierno,0,0,0,0
+42,,41250,Anticipos de efectivo y préstamos concedidos a terceros,0,0,0,0
+43,,41260,Cobros procedentes del reembolso de anticipos y préstamos concedidos a terceros,0,0,0,0
+44,,41270,"Pagos derivados de contratos de futuro, a término, de opciones y de permuta financiera",0,0,0,0
+45,,41280,"Cobros procedentes de contratos de futuro, a término, de opciones y de permuta financiera",0,0,0,0
+46,,41290,Cobros a entidades relacionadas,0,0,0,0
+47,,41300,Dividendos recibidos,0,0,0,0
+48,,41310,Intereses recibidos,0,0,0,0
+49,,41320,Impuestos a las ganancias reembolsados (pagados),0,0,0,0
+50,,41330,Otras entradas (salidas) de efectivo,-3500000,1190644,0,-2309356
+51,,41000,Flujos de efectivo netos procedentes o utilizados en actividades de inversión,-3634183,1139064,0,-2495119
+52,Flujos de efectivo netos procedentes o utilizados en actividades de financiación,42100,Importes procedentes de la emisión de acciones,0,0,0,0
+53,,42110,Importes procedentes de la emisión de otros instrumentos de patrimonio,0,0,0,0
+54,,42120,Pagos por adquirir o rescatar las acciones de la entidad,0,0,0,0
+55,,42130,Pagos por otras participaciones en el patrimonio,0,0,0,0
+56,,42130,Importes procedentes de préstamos de largo plazo,0,0,0,0
+57,,42140,Importes procedentes de préstamos de corto plazo,0,0,0,0
+58,,42150,Total importes procedentes de préstamos,0,0,0,0
+59,,42160,Préstamos de entidades relacionadas,0,1050865,0,1050865
+60,,42170,Pagos de préstamos,0,0,0,0
+61,,42180,Pagos de pasivos por arrendamientos financieros,0,0,0,0
+62,,42190,Pagos de préstamos a entidades relacionadas,0,-222951,0,-222951
+63,,42200,Importes procedentes de subvenciones del gobierno,0,0,0,0
+64,,42210,Dividendos pagados,0,0,0,0
+65,,42220,Intereses pagados,0,0,0,0
+66,,42230,Impuestos a las ganancias reembolsados (pagados),0,0,0,0
+67,,42240,Otras entradas (salidas) de efectivo,0,0,0,0
+68,,42000,Flujos de efectivo netos procedentes o utilizados en actividades de financiación,0,827914,0,827914
+69,,43000,"Incremento neto (disminución) en el efectivo y equivalentes al efectivo, antes del efecto de los cambios en la tasa de cambio",2627929,3160928,29293,5818150
+70,,44000,Efectos de la variación en la tasa de cambio sobre el efectivo y equivalentes al efectivo,0,0,0,0
+71,,45000,Incremento (disminución) neto de efectivo y equivalentes al efectivo,2627929,3160928,29293,5818150
+72,,46000,Efectivo y equivalentes al efectivo al principio del período,1160012,6282987,148098,7591097
+73,,47000,Efectivo y equivalentes al efectivo al final del período,3787941,9443915,177391,13409247

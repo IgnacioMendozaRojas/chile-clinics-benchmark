@@ -1,0 +1,27 @@
+,0,1,2,3,4,5,6,7,8,9
+1,CUADRO N° 1.6,,,,,,,,,
+2,"ESTADO DE RESULTADOS POR FUNCIÓN DEL PERIODO, POR ISAPRE ABIERTA",,,,,,,,,
+3,Montos en miles de pesos ($),,,,,,,,,
+4,JUNIO 2026,,,,,,,,,
+6,Cód.,Cuentas,Colmena Golden Cross S.A.,Cruz Blanca S.A.,Vida Tres S.A.,Nueva Masvida S.A.,Banmédica S.A.,Consalud S.A.,Esencial S.A.,Total I. Abiertas
+8,30010,Ingresos de actividades ordinarias,538444342,348215616,136081756,234309286,462024835,389373823,60247114,2168696772
+9,30020,Costo de ventas (-),487897523,312853066,133726974,199044555,433021956,341310111,52649579,1960503764
+10,30030,Ganancia bruta,50546819,35362550,2354782,35264731,29002879,48063712,7597535,208193008
+11,30040,Ganancias que surgen de la baja en cuentas de activos financieros medidos al costo amortizado,0,0,0,0,0,0,0,0
+12,30050,Pérdidas que surgen de la baja en cuentas de activos financieros medidos al costo amortizado,0,0,0,0,0,0,0,0
+13,30060,"Otros ingresos, por función",5024256,337111,424029,2860392,4904690,3674421,223521,17448420
+14,30070,Costos de distribución (-),0,0,0,0,0,0,0,0
+15,30080,Gasto de administración (-),45456232,29844529,8466851,40632362,36204586,33838211,10868324,205311095
+16,30090,"Otros gastos, por función (-)",5201731,1050991,59219,102420,139114,379840,0,6933315
+17,30100,Otras ganancias (pérdidas),3238099,2625662,0,0,1275,0,0,5865036
+18,30110,Ingresos financieros,4650891,1234646,1387451,4834040,3015655,3345235,178283,18646201
+19,30120,Costos financieros (-),101627,1588360,148397,204080,494535,1464353,487866,4489218
+20,30130,Participación en las ganancias (pérdidas) de asociadas y negocios conjuntos que se contabilicen utilizando el método de la participación,0,0,0,0,0,0,0,0
+21,30140,Diferencias de cambio,0,0,-113,0,403,0,0,290
+22,30150,Resultados por unidades de reajuste,-1369,-150162,55242,-18700,196511,-16868,1395,66049
+23,30160,Ganancias (pérdidas) que surgen de la diferencia entre el valor libro anterior y el valor justo de activos financieros reclasificados medidos a valor razonable,0,0,0,0,0,0,0,0
+24,30170,"Ganancia (pérdida), antes de impuestos",12699106,6925927,-4453076,2001601,283178,19384096,-3355456,33485376
+25,30180,Gasto por impuestos a las ganancias (-),2748016,1342409,-1411948,105235,-1011326,4083429,-1105175,4750640
+26,30190,Ganancia (pérdida) procedente de operaciones continuadas,9951090,5583518,-3041128,1896366,1294504,15300667,-2250281,28734736
+27,30200,Ganancia (pérdida) procedente de operaciones discontinuadas,0,0,0,0,0,0,0,0
+28,23070,Ganancia (pérdida),9951090,5583518,-3041128,1896366,1294504,15300667,-2250281,28734736

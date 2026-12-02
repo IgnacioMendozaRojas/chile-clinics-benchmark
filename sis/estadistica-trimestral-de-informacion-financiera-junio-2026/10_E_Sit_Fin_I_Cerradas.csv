@@ -1,0 +1,66 @@
+,0,1,2,3,4,5,6
+1,CUADRO N° 1.5.1,,,,,,
+2,"ESTADO DE SITUACIÓN FINANCIERA CLASIFICADO DEL PERIODO, POR ISAPRE CERRADA",,,,,,
+3,Montos en miles de pesos ($),,,,,,
+4,JUNIO 2026,,,,,,
+6,Rubro,Cód.,Cuentas de Activo,Isalud Ltda.,Fundación,Cruz Del Norte Ltda.,Total I. Cerradas
+8,Activos Corrientes,11010,Efectivo y Equivalentes al Efectivo,3787941,9443915,177391,13409247
+9,,11020,Otros activos financieros,1053,0,0,1053
+10,,11030,Otros activos no financieros,26833,268983,0,295816
+11,,11040,Deudores comerciales y otras cuentas por cobrar,779200,356026,139527,1274753
+12,,11050,Cuentas por Cobrar a Entidades Relacionadas,25824892,0,505988,26330880
+13,,11060,Inventarios,0,0,0,0
+14,,11070,Activos por impuestos,16804,2456,14159,33419
+15,,11080,Total de activos corrientes distintos de los activos o grupos de activos para su disposición clasificados como mantenidos para la venta o como mantenidos para distribuir a los propietarios,30436723,10071380,837065,41345168
+16,,11090,Activos o grupos de activos para su disposición clasificados como mantenidos para la venta ,0,0,0,0
+17,,11091,Activos o grupos de activos para su disposición clasificados como mantenidos para distribuir a los propietarios,0,0,0,0
+18,,11092,Activos o grupos de activos para su disposición clasificados como mantenidos para la venta o como mantenidos para distribuir a los propietarios,0,0,0,0
+19,,11000,Activos corrientes totales,30436723,10071380,837065,41345168
+20,Activos No Corrientes,12010,Otros activos financieros,2650217,12263550,1046195,15959962
+21,,12020,Otros activos no financieros,7419,616244,0,623663
+22,,12030,Derechos por cobrar,0,373279,0,373279
+23,,12040,Cuentas por Cobrar a Entidades Relacionadas,0,0,0,0
+24,,12050,Inversiones contabilizadas utilizando el método de la participación,0,0,0,0
+25,,12060,Activos intangibles distintos de la plusvalía,16373,333067,5924,355364
+26,,12070,Plusvalía,0,0,0,0
+27,,12080,"Propiedades, Planta y Equipo, Neto",227833,1698094,1529,1927456
+28,,12090,Propiedad de inversión,0,3700776,0,3700776
+29,,12100,Activos por impuestos diferidos,0,824353,148241,972594
+30,,12000,Total de activos no corrientes,2901842,19809363,1201889,23913094
+31,,10000,Total de activos,33338565,29880743,2038954,65258262
+35,CUADRO N° 1.5.2,,,,,,
+36,"ESTADO DE SITUACIÓN FINANCIERA CLASIFICADO DEL PERIODO, POR ISAPRE CERRADA",,,,,,
+37,Montos en miles de pesos ($),,,,,,
+38,JUNIO 2026,,,,,,
+40,Rubro,Cód.,Cuentas de Pasivo y Patrimonio,Isalud Ltda.,Fundación,Cruz Del Norte Ltda.,Total I. Cerradas
+42,Pasivos Corrientes,21010,Otros pasivos financieros,0,0,0,0
+43,,21020,Cuentas comerciales y otras cuentas por pagar,5413278,6931362,506788,12851428
+44,,21030,Cuentas por Pagar a Entidades Relacionadas,6722909,0,0,6722909
+45,,21040,Otras provisiones,4568900,5915419,457078,10941397
+46,,21050,Pasivos por Impuestos,221896,14923,20820,257639
+47,,21060,Provisiones por beneficios a los empleados,427755,570476,0,998231
+48,,21070,Otros pasivos no financieros,0,922,41099,42021
+49,,21071,Total de pasivos corrientes distintos de los pasivos incluidos en grupos de activos para su disposición clasificados como mantenidos para la venta,17354738,13433102,1025785,31813625
+50,,21072,Pasivos incluidos en grupos de activos para su disposición clasificados como mantenidos para la venta,0,0,0,0
+51,,21000,Pasivos corrientes totales,17354738,13433102,1025785,31813625
+52,Pasivos No Corrientes,22010,Otros pasivos financieros,0,0,0,0
+53,,22020,Otras cuentas por pagar,121129,0,0,121129
+54,,22030,Cuentas por Pagar a Entidades Relacionadas,0,0,0,0
+55,,22040,Otras provisiones,0,1007836,0,1007836
+56,,22050,Pasivo por impuestos diferidos,1054894,0,5891,1060785
+57,,22060,Provisiones por beneficios a los empleados,1317606,1230600,219993,2768199
+58,,22070,Otros pasivos no financieros,0,0,0,0
+59,,22000,Total de pasivos no corrientes,2493629,2238436,225884,4957949
+60,,20000,Total pasivos,19848367,15671538,1251669,36771574
+61,Patrimonio,23010,Capital emitido,3198617,208153,50000,3456770
+62,,23020,Ganancias (pérdidas) acumuladas,7022772,6768728,596087,14387587
+63,,23030,Primas de emisión,0,0,0,0
+64,,23040,Acciones propias en cartera,0,0,0,0
+65,,23050,Otras participaciones en el patrimonio,0,0,0,0
+66,,23060,Otras reservas,944244,5536877,101846,6582967
+67,,23070,Resultado del Ejercicio,2324565,1695447,39352,4059364
+68,,23071,Dividendos Provisorios,0,0,0,0
+69,,23072,Patrimonio atribuible a los propietarios de la controladora,13490198,14209205,787285,28486688
+70,,23073,Participaciones no controladoras,0,0,0,0
+71,,23000,Patrimonio total,13490198,14209205,787285,28486688
+72,,24000,Total de patrimonio y pasivos,33338565,29880743,2038954,65258262
