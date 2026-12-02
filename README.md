@@ -33,24 +33,24 @@
 ## Latest reading
 
 <!-- latest:start -->
-**Latest reading: 2026Q3.** In 2026Q2, CLC's allowance covered 48% of its gross trade receivables (at most 18% in 2017–2021); LTM cost of risk was 8.7% at CLC, 1.7% at Indisa and 2.7% at RedSalud.
+**Latest reading: 2026Q3.** In 2026Q3, CLC's allowance covered 48% of its gross trade receivables (at most 18% in 2017–2021); LTM cost of risk was 2.6% at CLC, 1.8% at Indisa and 2.7% at RedSalud.
 
 | Indicator | Latest | Quarter before | Change | Note |
 |---|---:|---:|---:|---|
-| CLC: Allowance for credit losses / gross trade receivables | 48.1% | 52.2% | -4.1 pp | latest is 2026Q2 |
-| CLC: Gross trade receivables more than 180 days past due | 59.4% | 57.3% | +2.2 pp | latest is 2026Q2 |
-| CLC: Cost of risk (credit losses / revenue, LTM) | 8.7% | 9.4% | -0.7 pp | latest is 2026Q2 |
-| CLC: EBITDA margin before credit losses, LTM | -4.9% | -10.1% | +5.2 pp | latest is 2026Q2 |
-| Indisa: Allowance for credit losses / gross trade receivables | 16.2% | 18.1% | -1.9 pp | latest is 2026Q2 |
-| Indisa: Gross trade receivables more than 180 days past due | 26.1% | 33.9% | -7.8 pp | latest is 2026Q2 |
-| Indisa: Cost of risk (credit losses / revenue, LTM) | 1.7% | 1.7% | +0.0 pp | latest is 2026Q2 |
-| Indisa: EBITDA margin before credit losses, LTM | 13.0% | 13.0% | +0.0 pp | latest is 2026Q2 |
+| CLC: Allowance for credit losses / gross trade receivables | 48.4% | 48.1% | +0.2 pp |  |
+| CLC: Gross trade receivables more than 180 days past due | 58.5% | 59.4% | -1.0 pp |  |
+| CLC: Cost of risk (credit losses / revenue, LTM) | 2.6% | 8.7% | -6.1 pp |  |
+| CLC: EBITDA margin before credit losses, LTM | -2.3% | -4.9% | +2.6 pp |  |
+| Indisa: Allowance for credit losses / gross trade receivables | 16.4% | 16.2% | +0.1 pp |  |
+| Indisa: Gross trade receivables more than 180 days past due | 28.6% | 26.1% | +2.5 pp |  |
+| Indisa: Cost of risk (credit losses / revenue, LTM) | 1.8% | 1.7% | +0.0 pp |  |
+| Indisa: EBITDA margin before credit losses, LTM | 13.2% | 13.0% | +0.2 pp |  |
 | RedSalud: Allowance for credit losses / gross trade receivables | 18.3% | 19.3% | -1.0 pp |  |
 | RedSalud: Gross trade receivables more than 180 days past due | 37.7% | 37.5% | +0.2 pp |  |
 | RedSalud: Cost of risk (credit losses / revenue, LTM) | 2.7% | 2.0% | +0.7 pp |  |
 | RedSalud: EBITDA margin before credit losses, LTM | 15.1% | 13.7% | +1.4 pp |  |
 
-*Updated automatically on 2026-11-16 from the CMF filings. pp = percentage points. Cost of risk is estimated from the allowance roll-forward except where the issuer files the IFRS 9 line (see Method). A note gives the quarter when an issuer lags the others.*
+*Updated automatically on 2026-12-02 from the CMF filings. pp = percentage points. Cost of risk is estimated from the allowance roll-forward except where the issuer files the IFRS 9 line (see Method). A note gives the quarter when an issuer lags the others.*
 <!-- latest:end -->
 
 ## What moved first

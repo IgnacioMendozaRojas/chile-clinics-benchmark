@@ -273,8 +273,10 @@ clc,ifrs-full:AdministrativeExpense,2025-01-01,2025-03-31,2.7532e+10,2025Q1,2.61
 clc,ifrs-full:CostOfSales,2025-01-01,2025-03-31,3.64807e+10,2025Q1,3.74014e+10,2026Q1,0.025237
 clc,ifrs-full:GrossProfit,2025-01-01,2025-03-31,3.23415e+08,2025Q1,-5.9725e+08,2026Q1,-2.8467
 clc,ifrs-full:AdministrativeExpense,2025-01-01,2025-06-30,3.77058e+10,2025Q2,3.7019e+10,2026Q2,-0.0182171
-clc,ifrs-full:CurrentLiabilities,,2025-12-31,1.47785e+11,2025Q4,1.57386e+11,2026Q2,0.0649675
-clc,ifrs-full:TradeAndOtherCurrentPayables,,2025-12-31,6.79114e+10,2025Q4,8.31538e+10,2026Q2,0.224445
+clc,ifrs-full:AdministrativeExpense,2025-01-01,2025-09-30,5.45011e+10,2025Q3,5.39527e+10,2026Q3,-0.0100615
+clc,ifrs-full:CashFlowsFromUsedInOperatingActivities,2025-01-01,2025-09-30,-6.12191e+10,2025Q3,-6.86092e+10,2026Q3,-0.120716
+clc,ifrs-full:CurrentLiabilities,,2025-12-31,1.47785e+11,2025Q4,1.57386e+11,2026Q3,0.0649675
+clc,ifrs-full:TradeAndOtherCurrentPayables,,2025-12-31,6.79114e+10,2025Q4,8.31538e+10,2026Q3,0.224445
 indisa,ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,2016-01-01,2016-03-31,3.66704e+09,2016Q1,2.80832e+09,2017Q1,-0.234173
 indisa,ifrs-full:CashFlowsFromUsedInOperatingActivities,2016-01-01,2016-06-30,6.6757e+09,2016Q2,4.06353e+09,2017Q2,-0.391296
 indisa,ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities,2016-01-01,2016-06-30,8.2724e+09,2016Q2,5.66022e+09,2017Q2,-0.31577

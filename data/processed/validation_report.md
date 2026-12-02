@@ -1,13 +1,13 @@
 # Validation report
 
-**0 errors, 0 warnings, 5 explained, 102 info.**
+**0 errors, 0 warnings, 5 explained, 103 info.**
 
 ## Coverage
 
 | Issuer | Quarters | First | Last |
 |---|---|---|---|
-| clc | 42 | 2016Q1 | 2026Q2 |
-| indisa | 42 | 2016Q1 | 2026Q2 |
+| clc | 43 | 2016Q1 | 2026Q3 |
+| indisa | 43 | 2016Q1 | 2026Q3 |
 | redsalud | 43 | 2016Q1 | 2026Q3 |
 | banmedica | 34 | 2016Q1 | 2024Q2 |
 | bupa | 25 | 2016Q1 | 2022Q1 |
@@ -87,6 +87,7 @@
 | restated | clc | 2024Q4 | 20 | 20 figures restated: AdministrativeExpense, Assets, CostOfSales, CurrentAssets, CurrentLiabilities, DepreciationAndAmortisationExpense, Equity, EquityAndLiabilities, EquityAttributableToOwnersOfParent, GrossProfit, IncomeTaxExpenseContinuingOperations, Liabilities, NoncurrentAssets, OtherCurrentFinancialLiabilities, ProfitLoss, ProfitLossAttributableToOwnersOfParent, ProfitLossBeforeTax, Revenue, TradeAndOtherCurrentPayables, TradeAndOtherCurrentReceivables |
 | restated | clc | 2025Q1 | 3 | 3 figures restated: AdministrativeExpense, CostOfSales, GrossProfit |
 | restated | clc | 2025Q2 | 1 | 1 figures restated: AdministrativeExpense |
+| restated | clc | 2025Q3 | 2 | 2 figures restated: AdministrativeExpense, CashFlowsFromUsedInOperatingActivities |
 | restated | clc | 2025Q4 | 2 | 2 figures restated: CurrentLiabilities, TradeAndOtherCurrentPayables |
 | restated | indisa | 2016Q1 | 1 | 1 figures restated: PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities |
 | restated | indisa | 2016Q2 | 2 | 2 figures restated: CashFlowsFromUsedInOperatingActivities, PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities |
