@@ -164,3 +164,21 @@ variables:
     # filed by RedSalud only (24 of its 42 filings); used in the credit-loss proxy
     sign: expense
     tags: [cl-ci:CastigosDelPeriodo]
+
+  # ---- cost structure (what revenue pays for) ---------------------------------
+  employee_benefits_expense:
+    kind: flow
+    label: Employee benefits expense (accrual)
+    # filed by Indisa and RedSalud; CLC does not tag it (2024Q4-2026Q3 checked)
+    sign: expense
+    tags: [ifrs-full:EmployeeBenefitsExpense]
+  payments_to_employees:
+    kind: flow
+    label: Cash paid to and on behalf of employees (direct-method cash flow)
+    sign: expense
+    tags: [ifrs-full:PaymentsToAndOnBehalfOfEmployees]
+  payments_to_suppliers:
+    kind: flow
+    label: Cash paid to suppliers of goods and services, incl. medical fees and supplies (direct-method cash flow)
+    sign: expense
+    tags: [ifrs-full:PaymentsToSuppliersForGoodsAndServices]

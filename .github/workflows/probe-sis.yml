@@ -1,0 +1,35 @@
+name: Probe Superintendencia de Salud
+
+# Manual check: can GitHub-hosted runners download the Superintendencia de Salud's statistics,
+# and how are the spreadsheets laid out? Nothing is committed; results go to run annotations.
+on:
+  workflow_dispatch:
+    inputs:
+      pattern:
+        description: "regular expression on the file URL (empty = default set)"
+        default: ""
+      max_files:
+        description: "newest matching files to download"
+        default: "8"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --no-cache-dir . openpyxl xlrd
+      - name: Probe
+        env:
+          PATTERN: ${{ inputs.pattern }}
+          MAX_FILES: ${{ inputs.max_files }}
+        run: |
+          args=(--annotate --max-files "$MAX_FILES")
+          [ -n "$PATTERN" ] && args+=(--pattern "$PATTERN")
+          python -m clinics.sis_probe "${args[@]}"
